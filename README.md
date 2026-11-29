@@ -34,6 +34,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Replika](https://replika.com) - An AI companion focused on emotional support and conversation.
   - **Tags**: `Free` `Subscription` `AI` `Companion` `Mental Health`
   - **Pricing**: Free, Premium
+    
 
 ## Image & Art
 
@@ -166,3 +167,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [SASA](https://www.usesasa.com/) - AI-powered accounting
   - **Tags**: `Free` `Subscription` `AI` `Accoutning` `Bookkeeping` `Receipt Scanning` `Invoicing`
   - **Pricing**: Free tier, Premium
+## Sports & Predictions
+
+- [Footalytics](https://footalytics.farvor.com/) - Chat with AI about any football match: win/draw/loss, over 2.5 goals, BTTS and correct-score probabilities from a Dixon-Coles Poisson model with Elo-style ratings. Every prediction is locked before kickoff and graded in public.
+  - **Tags**: `Freemium` `AI` `Chatbot` `Football` `Sports Analytics` `Predictions`
+  - **Pricing**: Freemium
