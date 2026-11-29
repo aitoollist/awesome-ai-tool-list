@@ -37,6 +37,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [Free AI Generator](https://freeaigenerator.ai) - Free AI image generator and 720p short video maker. Generate 1 image without login; after email verification you get 30 free credits (2 credits per image, 3 per video), no auto-renewal.
+  - **Tags**: `Free` `Freemium` `AI` `Image` `Text-to-Image` `Video` `Text-to-Video`
+  - **Pricing**: Free credits, pay-as-you-go
+  - **Contact**: seo@freeaigenerator.ai
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
