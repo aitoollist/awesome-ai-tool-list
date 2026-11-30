@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [imov.dev](https://imov.dev/) - All-in-one AI studio for generating videos, images, and music from text or image prompts.
+  - **Tags**: `Freemium` `AI` `Text to Image` `Image to Video` `AI Music`
+  - **Pricing**: Pay-as-you-go credit packs from $9 one-time
+  - **Contact**: https://x.com/WZhou66454
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
