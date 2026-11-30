@@ -70,6 +70,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Doodle to Art](https://doodletoart.site/en) - Generate and download one original illustration free per account by sketching in the browser and choosing a style.
+  - `Freemium` `illustration` `sketch-to-image` `drawing`
+  - A failed generation preserves the free allowance, and later images use prepaid credits.
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
