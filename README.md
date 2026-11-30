@@ -90,6 +90,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Voice` `Text-to-Speech`
   - **Pricing**: Free tier, Premium
 
+
+- [Make Me Rap](https://makemerap.com) - Turn any portrait photo and custom lyrics into a lip-synced AI rap music video gift.
+  - **Tags**: `AI` `Audio` `Music` `Video` `Pay-per-use`
+  - **Pricing**: Free rehearsal previews, Pay-per-video
+
 ## Productivity
 
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
