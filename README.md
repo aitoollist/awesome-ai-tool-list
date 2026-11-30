@@ -133,6 +133,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
  
   
   
+- [SkillHey](https://skillhey.com) - Curated library of reusable AI skills and workflows for creative and development work.
+  - `Freemium` `agent-skills` `developer-tools` `productivity`
+  - Browse and reuse AI skills and workflows in one library.
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
