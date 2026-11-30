@@ -92,6 +92,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [TruckerFetch MCP](https://truckerfetch.com/mcp) - Connects AI assistants to U.S. motor-carrier research based on dated FMCSA records.
+  - `Subscription` `MCP` `Research` `Logistics`
+  - Review a carrier's reported operating authority and insurance filing history with source dates.
+
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
