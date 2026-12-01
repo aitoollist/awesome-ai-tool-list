@@ -131,6 +131,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
  
+- [AIVideoWatch](https://aivideowatch.com) - Live AI video pricing index & cost-per-usable-clip calculator across 53 platforms and 299 direct APIs.
+  - **Tags**: `Free` `AI Video` `Developer Tools` `Analytics` `API` `MCP`
+  - **Pricing**: Free
+  - **Contact**: data@aivideowatch.com
   
   
 ## Writing
