@@ -69,6 +69,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Alt text` `Seo` `a11y`
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
+- [Drawcil](https://drawcil.com/) - Turns a reference photo into a four-stage pencil lesson with illustrations and checkpoints for drawing on paper.
+  - **Tags**: `AI` `Drawing` `Education` `Art`
+  - **Pricing**: Free sample, subscription for personal lessons
+
 
 ## Audio & Speech
 
