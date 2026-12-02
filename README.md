@@ -92,6 +92,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [VideoGen ChatGPT Plugin](https://videogen.io/integrations/chatgpt) - Generate and edit videos in ChatGPT from prompts, scripts, and ideas.
+  - **Tags**: `Freemium` `AI` `Video` `ChatGPT`
+  - **Pricing**: Free tier, paid plans
+  - Create ads, explainers, courses, and social videos with an embedded editor.
+
+
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
