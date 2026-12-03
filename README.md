@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [FaceSwapAI](https://faceswapai.com/?utm_source=aitoollist.org) - Browser-based AI face swap for photos, group photos of up to 10 faces, videos and GIFs. HD results, no watermark, files auto-deleted.
+  - **Tags**: `AI` `Photo` `Video` `Face Swap` `Free`
+  - **Pricing**: Free, Credits system
+  - **Contact**: seo1@deepswapai.com
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
@@ -108,15 +113,6 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Transcription` `Meetings`
   - **Pricing**: Free tier, Pro
   - **Contact**: https://x.com/otter_ai
-
-- [SocialPilot AI Schedule](https://chatgpt.com/g/g-67b5982938d881918a04bc76979557fc-socialpilot-ai-scheduler) - The tool helps schedule, publish, and manage posts across multiple social platforms.
-  - **Tags**: `Social Media AI Scheduler` `Social Media Management` `Social Media Marketing`
-  - **Pricing**: Free
-  
-- [HelloQuery](https://www.helloquery.com) - Lets your customers (or your team) chat directly with their data. 
-  - **Tags**: `Free` `AI` `Development` `Database`
-  - **Pricing**: Free tier, Basic, Pro, Enterprise
-  - **Contact**: [https://x.com/leenyburger](https://x.com/leenyburger)
 
 - [Pie Chart Maker](https://piechartmaker.site) - Create Free Pie Charts Instantly
   - **Tags**: `Free` `pie chart` `Productivity` `Business`
