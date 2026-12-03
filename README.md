@@ -16,6 +16,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Chat & Text
 
+- [MathSolver.tools](https://mathsolver.tools/) - Browser-based AI math solver with step-by-step solutions for typed questions, word problems, or photos.
+  - `Free/Premium` `AI` `Math` `Education` `Photo Input`
+  - Guests may try 3 solves per day, up to 30 per month; free AI access is subject to availability.
+
 - [AI Japanese Tutor](https://www.aijapanesetutor.org) - AI voice chat bot for practising Japanese conversation and speaking skills in a variety of role-play scenarios. Learn JLPT vocabulary, grammar and Japanese verb conjugations with our voice-based exercises.
   - **Tags**: `Free` `AI` `Chatbot` `Role-play` `Japanese` `Language Learning` `JLPT`
   - **Pricing**: Free
