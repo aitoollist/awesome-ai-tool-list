@@ -42,6 +42,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free
   - **Contact**: https://x.com/aiimggenerator
 
+- [BareFilm](https://barefilm.com) - Turns a single unedited selfie into authentic iPhone 26mm lifestyle and 35mm film portraits without glossy AI skin smoothing.
+  - **Tags**: `Freemium` `AI` `Image` `Portrait` `Photography`
+  - **Pricing**: Freemium (20 free credits on signup)
+  - **Contact**: Barrrrrt0909@163.com
+
 - [Lexica](https://lexica.art) - AI art search engine and generation platform.
   - **Tags**: `Free` `AI` `Search` `Generation` `Community`
   - **Pricing**: Free
