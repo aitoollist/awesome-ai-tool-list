@@ -37,6 +37,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [Refto](https://refto.one) - Local-first reference library for macOS (images, videos, audio, PDFs, web pages) with on-device AI visual, semantic, color, and OCR search, Notch Shelf, browser extensions, and a built-in MCP server (plus a free web design inspiration gallery at [refto.one/explore](https://refto.one/explore)).
+  - **Tags**: `macOS` `Design` `Local AI` `Visual Search` `MCP`
+  - **Pricing**: 15-day free trial + one-time purchase (Explore gallery is free)
+  - **Contact**: hi@refto.one
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
