@@ -130,6 +130,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Ourdia] (https://ourdia.com/) - Reclaim 5 hours per week
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
+  - [IFAK Builder](https://www.rutenmedical.com/) - AI first aid kit builder that creates a personalized IFAK packing list based on your activity, environment, and medical needs.
+  - **Tags**: `Free` `AI` `Health` `First Aid` `Emergency Preparedness`
+  - **Pricing**: Free
  
   
   
