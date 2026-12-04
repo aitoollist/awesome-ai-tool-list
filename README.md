@@ -132,6 +132,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Paid
  
   
+- [AI Tool Dealer](https://aitooldealer.com) - Independent AI software directory and 2026 pricing database cataloging 200+ tools across 10 categories.
+  - **Tags**: `Free` `AI` `Directory` `Pricing` `Productivity`
+  - **Pricing**: Free
   
 ## Writing
 
