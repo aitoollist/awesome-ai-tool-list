@@ -130,6 +130,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Ourdia] (https://ourdia.com/) - Reclaim 5 hours per week
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
+
+- [Qorqbot](https://49agents.com/qorqbot/) - Proactive AI agent that runs on the Claude, Codex and other subscriptions you already pay for and gets long-running business work done in the background.
+  - **Tags**: `AI Agents` `Productivity` `Workflow Automation`
+  - **Pricing**: Free for personal use; commercial use free until Jan 1, 2027, then $10/month
  
   
   
