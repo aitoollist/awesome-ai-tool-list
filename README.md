@@ -35,6 +35,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Companion` `Mental Health`
   - **Pricing**: Free, Premium
 
+- [Portal Messenger](https://messenger.portal.ai) - Answers your Telegram, WhatsApp, Messenger and Instagram chats in your own voice, and waits for you on money, times and promises.
+  - **Tags**: `Free` `AI` `Chatbot` `Messaging` `Assistant`
+  - **Pricing**: Free (closed testing)
+
 ## Image & Art
 
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
