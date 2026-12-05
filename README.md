@@ -130,9 +130,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Ourdia] (https://ourdia.com/) - Reclaim 5 hours per week
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
- 
-  
-  
+
+- [Ninja Builder](https://ninjabuilder.app) - Desktop app (Mac, Windows, Linux) that turns the Claude, ChatGPT, Gemini or Copilot subscription you already pay for into an AI coding studio with agents, live preview and checkpoints.
+  - **Tags**: `FreeTrial` `AI` `Coding` `Development`
+  - **Pricing**: 14-day free trial, then $4.99/month
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
