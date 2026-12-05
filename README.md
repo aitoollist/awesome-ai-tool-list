@@ -92,6 +92,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [FairValid MCP](https://fairvalid.com/help/mcp) - Hosted MCP tools and agent skills for single or bulk email verification, job results and workspace credits.
+  - `Freemium` `MCP` `Email Verification` `Agent Skills`
+  - FairValid account with OAuth or a scoped API key required; 300 shared free workspace credits per month, with paid credits available.
+
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
