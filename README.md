@@ -70,6 +70,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Dola AI Video](https://www.dolai.video/) - Browser-based tool for generating and editing images and making short AI videos from text prompts or still images.
+  - `Freemium` `image-generation` `image-editing` `video-generation`
+  - Starter access covers image creation; video generation uses paid credits.
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
