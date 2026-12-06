@@ -166,3 +166,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [SASA](https://www.usesasa.com/) - AI-powered accounting
   - **Tags**: `Free` `Subscription` `AI` `Accoutning` `Bookkeeping` `Receipt Scanning` `Invoicing`
   - **Pricing**: Free tier, Premium
+
+- [AutoCat](https://autocatsol.com/) - Free Solana AI analytics desk with 31 tools: token risk scans, whale and bundle cluster bubble maps, price and whale alerts, a strategy backtester, and a $10K paper trading arena.
+  - **Tags**: `Free` `AI` `Crypto` `Solana` `Analytics` `Trading`
+  - **Pricing**: Free
+  - **Contact**: https://x.com/autocat_ai
