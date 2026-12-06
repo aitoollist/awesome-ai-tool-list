@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Polomu](https://polomu.com) - AI family photo generator that turns separate photos into one natural family portrait, or adds a missing person to a group photo.
+  - **Tags**: `Free` `AI` `Family Photo` `Family Portrait` `Photo Editing`
+  - **Pricing**: Free, one-time credit packs coming soon
+  - **Contact**: support@polomu.com
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
