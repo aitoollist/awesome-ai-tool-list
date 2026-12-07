@@ -89,6 +89,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [AI speaker](https://ai-speaker.net/) - Free online text to speech.
   - **Tags**: `Free` `Subscription` `AI` `Voice` `Text-to-Speech`
   - **Pricing**: Free tier, Premium
+- [Name in Tune](https://nameintune.com/) - Create personalized English song gifts from names and memories with editable lyrics and a private gift page.
+  - `Paid recordings from $9` `AI` `Music` `Personalized Gifts`
+  - Review lyrics before recording; download completed songs as MP3 or WAV.
+
 
 ## Productivity
 
