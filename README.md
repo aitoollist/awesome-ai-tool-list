@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+
+- [Santa Visit Video](https://santavisitvideo.com/) - Turn one front-door or living-room photo into a personalized 15-second night-vision doorbell or home camera Santa video whispering kids' names.
+  - `Paid` `Freemium` `ai-video` `holiday` `personalized-video`
+  - One-time pricing from $7.99 with no subscription, plus a free 9:16 storybook Santa greeting option
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
