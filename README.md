@@ -35,6 +35,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Companion` `Mental Health`
   - **Pricing**: Free, Premium
 
+- [Kionese](https://kionese.com) - Relationship clarity AI: describe one relationship situation, answer 12 guided questions, and get a direct personal read on what is happening, what it means, and one clear next step.
+  - **Tags**: `Freemium` `AI` `Chatbot` `Relationships`
+  - **Pricing**: Free to start, Premium
+
 ## Image & Art
 
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
