@@ -133,6 +133,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
  
   
   
+- [SocialMediaScraper](https://socialmediascraper.org/) - Public social-data REST API and MCP endpoint for AI-agent research workflows.
+  - `Paid` `API` `MCP` `AI Agents` `Social Media Research`
+  - 197 documented public-data operations; customer authorization and prepaid usage are required.
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
