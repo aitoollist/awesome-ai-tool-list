@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Photo Tool Shed AI Background Remover](https://phototoolshed.com/background-remover/) - Removes photo backgrounds locally in the browser using an AI model.
+  - **Tags**: `Free` `AI` `Image` `Background Removal`
+  - **Pricing**: Free
+  - Refine edges with Erase and Restore brushes, then export a transparent PNG.
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
