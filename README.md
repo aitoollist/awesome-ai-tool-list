@@ -31,6 +31,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Premium
   - **Contact**: https://x.com/character_ai
 
+- [Character Agent](https://characteragent.ai/) - AI character chat and interactive roleplay for iPhone and iPad.
+  - `Free/Premium` `chatbot` `roleplay` `ios`
+  - Edit character memories and talk hands-free with on-device voice.
+
 - [Replika](https://replika.com) - An AI companion focused on emotional support and conversation.
   - **Tags**: `Free` `Subscription` `AI` `Companion` `Mental Health`
   - **Pricing**: Free, Premium
