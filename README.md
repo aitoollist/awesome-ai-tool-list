@@ -70,6 +70,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [RainbowPetAI](https://rainbowpetai.com/) - Create an online memorial for a pet and use optional AI tools to restore photos or make keepsakes.
+  - `Freemium` `AI` `Image Restoration` `Pet Memorial`
+  - Create one basic memorial for free and share it with family and friends.
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
