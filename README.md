@@ -37,6 +37,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [AI Christmas](https://aichristmas.io/) - Combine 1 to 6 separate family and pet photos into one realistic Christmas portrait, printable 5x7 card, or 10-second holiday video.
+  - **Tags**: `Freemium` `AI` `Image` `Portrait` `Holiday-Card`
+  - **Pricing**: Free preview (no sign-up), one-time credit packs from $4.99
+  - **Contact**: mailto:support@aichristmas.io
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
