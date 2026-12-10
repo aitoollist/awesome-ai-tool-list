@@ -75,6 +75,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
   - **Tags**: `Free` `Subscription` `AI` `Voice` `Text-to-Speech`
   - **Pricing**: Free tier, Premium
+
+- [IMBA Wallet Agent Spend MCP](https://imbawallet.com) - Open-source MIT MCP server and fintech spend-control layer issuing policy-capped virtual Visa & Mastercard cards and travel eSIMs for AI agents.
+  - **Tags**: `Free` `Open Source` `MCP` `AI Agents` `Finance`
+  - **Pricing**: Free MCP / Freemium API
+  - **Contact**: https://github.com/IMBAwallet/agent-mcp
   - **Contact**: https://x.com/elevenlabsio
 
 - [Murf.ai](https://murf.ai) - AI voice generator for professional voiceovers.
