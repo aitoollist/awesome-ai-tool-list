@@ -35,6 +35,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Companion` `Mental Health`
   - **Pricing**: Free, Premium
 
+- [Cingsi API](https://api.cingsi.xyz) - Chinese domestic models at 10% of official price, pay-as-you-go, OpenAI-compatible API.
+  - **Tags**: `API` `LLM` `DeepSeek` `Pay-as-you-go`
+  - **Pricing**: Pay-as-you-go
+
 ## Image & Art
 
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
