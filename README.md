@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Face Analysis](https://faceanalysis.app/) - Face Analysis is a free, English-language browser tool for exploring face shape, facial proportions, and symmetry from one front-facing photo.
+  - **Tags**: `Free` `AI` `Face` `Analysis` `Browser`
+  - **Pricing**: Free
+  - **Contact**: https://x.com/Monstro_yu
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
