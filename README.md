@@ -133,6 +133,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
  
   
   
+- [BeeAI](https://bee.njstack.com/) - AI chat, visual workflows and tool connections in one desktop app.
+  - **Tags**: `Freemium` `AI` `Workflow Automation` `Productivity` `AI Agents`
+  - **Pricing**: Free tier, Freemium
+  - Save repeatable workflows and inspect each run in the execution log.
+  - **Contact**: https://x.com/wuslqar
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
