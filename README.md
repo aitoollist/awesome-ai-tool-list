@@ -37,6 +37,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [FreeAIGenerator.ai](https://freeaigenerator.ai) - Free browser-based AI image generator: one image per browser every 30 days without an account, plus local image-to-image editing (up to 10 MiB) and MP4 trimming.
+  - **Tags**: `Free` `Freemium` `AI` `Image` `Text-to-Image` `Image-to-Image`
+  - **Pricing**: Free tier, optional paid credits
+  - **Contact**: https://freeaigenerator.ai
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
