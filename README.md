@@ -118,6 +118,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free tier, Basic, Pro, Enterprise
   - **Contact**: [https://x.com/leenyburger](https://x.com/leenyburger)
 
+- [StudioQuack](https://studioquack.com) - Private AI assistants and intelligent workflow automation powered by Local and Hybrid LLMs, with BPMN-compliant workflows and AI-assisted enterprise integrations while keeping sensitive data in-house.
+  - **Tags**: `Freemium` `Subscription` `AI` `Workflow Automation` `Enterprise` `Local LLM` `BPMN`
+  - **Pricing**: Free trial, Enterprise
+  - **Contact**: https://studioquack.com
+
 - [Pie Chart Maker](https://piechartmaker.site) - Create Free Pie Charts Instantly
   - **Tags**: `Free` `pie chart` `Productivity` `Business`
   - **Pricing**: Free
