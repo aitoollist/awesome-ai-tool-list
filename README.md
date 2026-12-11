@@ -16,6 +16,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Chat & Text
 
+- [Beiluo API (北洛API)](https://beiluoxi.xyz/) - A developer gateway for accessing chat and text models through compatible APIs.
+  - `Paid` `API` `Chat` `Developer Tools`
+  - Its [setup guide](https://beiluoxi.xyz/help/_full.html) covers Codex CLI and Claude Code.
+
 - [AI Japanese Tutor](https://www.aijapanesetutor.org) - AI voice chat bot for practising Japanese conversation and speaking skills in a variety of role-play scenarios. Learn JLPT vocabulary, grammar and Japanese verb conjugations with our voice-based exercises.
   - **Tags**: `Free` `AI` `Chatbot` `Role-play` `Japanese` `Language Learning` `JLPT`
   - **Pricing**: Free
