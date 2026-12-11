@@ -69,6 +69,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Alt text` `Seo` `a11y`
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
+ 
+
+  - [Visabildio](https://visabildio.de) - AI-powered biometric passport, national ID, and visa photo editor & free compliance checker (50+ countries, 300 DPI, GDPR-compliant).
+    - **Tags**: `Freemium` `AI` `Image` `Passport Photo` `Visa Photo` `Biometric`
+    - **Pricing**: Free biometric checker, €6.99 one-time download
 
 ## Audio & Speech
 
