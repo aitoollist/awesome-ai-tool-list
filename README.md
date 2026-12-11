@@ -92,6 +92,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [SMTasker](https://smtasker.com/) - Social media management software with Skye AI Manager for configuring publishing and engagement routines across multiple accounts.
+  - `Paid with trial` `social media` `automation` `AI assistant`
+  - Manage posting schedules, task limits, and activity logs from a browser dashboard.
+
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
