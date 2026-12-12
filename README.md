@@ -9,6 +9,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 ## Contents
 - [Chat & Text](#chat--text)
 - [Image & Art](#image--art)
+- [Video & Animation](#video--animation)
 - [Audio & Speech](#audio--speech)
 - [Productivity](#productivity)
 - [Writing](#writing)
@@ -69,6 +70,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Alt text` `Seo` `a11y`
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
+
+## Video & Animation
+
+- [Rapframe](https://rapframe.com/) - Make a short AI rap performance video from a portrait or a scene description.
+  - `Paid` `video` `music` `photo-to-video`
+  - Set the clip length to 5, 10 or 15 seconds in the custom workspace and download the MP4.
 
 ## Audio & Speech
 
