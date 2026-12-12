@@ -133,6 +133,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
  
   
   
+- [vramfit](https://github.com/RoRoToCode/vramfit) - Estimate local LLM VRAM from a GGUF file header without downloading the weights; CLI and browser tool with JSON output.
+  - **Tags**: `Free` `Open Source` `AI` `LLM` `Developer Tools` `CLI` `VRAM` `GGUF`
+  - **Pricing**: Free
+  - **Contact**: https://www.roroto.com/tools/vramfit/
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
