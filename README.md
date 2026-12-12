@@ -92,6 +92,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [RenderLion](https://renderlion.com/) - Create narrated videos from an idea, script, webpage, or photos.
+  - `Free/Premium` `video` `text-to-video` `productivity`
+  - Edit the script, voice, captions, and timing before exporting an MP4 in multiple aspect ratios.
+
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
