@@ -73,9 +73,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Video & Animation
 
-- [Rapframe](https://rapframe.com/) - Create short AI rap music videos from a text idea or a song and a reference photo.
-  - `Freemium` `AI` `Video` `Music` `Content Creation`
-  - Download 5- or 10-second clips in vertical, square, or widescreen format for release teasers and social posts.
+- [Rapframe](https://rapframe.com/) - Make a short AI rap performance video from a portrait or a scene description.
+  - `Paid` `video` `music` `photo-to-video`
+  - Set the clip length to 5, 10 or 15 seconds in the custom workspace and download the MP4.
 
 ## Audio & Speech
 
