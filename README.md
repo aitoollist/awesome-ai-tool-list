@@ -90,6 +90,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Voice` `Text-to-Speech`
   - **Pricing**: Free tier, Premium
 
+- [YHZ.IO](https://yhz.io) - AI music studio for creating songs from prompts or lyrics, making cover arrangements, separating stems, and reusing voices.
+  - **Tags**: `Paid` `Subscription` `AI` `Music` `Song Generation` `Stem Separation` `Voice Models`
+  - **Pricing**: Subscriptions, one-time credit packs
+  - **Contact**: https://x.com/WZhou66454
+
 ## Productivity
 
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
