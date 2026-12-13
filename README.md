@@ -92,12 +92,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
-- [Lead Scorer](https://lead-scorer.com) - Approval-first AI SDR agents for solo founders, with a free CRM.
-  - **Tags**: `Freemium` `AI SDR` `CRM` `Sales Automation`
-  - **Pricing**: Free CRM; AI agents from EUR 49/month
-  - Finds and scores prospects, researches dated buying signals, and drafts personal LinkedIn and email outreach for human approval before sending.
-  - **Contact**: https://x.com/leadscorerapp
-
+- [Lead Scorer](https://lead-scorer.com) - Run B2B marketing and sales from your AI agent, from market research and LinkedIn content to prospect qualification and closing.
+  - `Freemium` `CRM` `marketing` `MCP`
+  - Monitor conversations, schedule approved LinkedIn posts, and track deals. The CRM and MCP connection are free. Pro is €99/month. [MCP guide](https://lead-scorer.com/docs/mcp) · [Outreach plugin](https://github.com/nymphar-ai/lead-scorer-plugin)
 
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
