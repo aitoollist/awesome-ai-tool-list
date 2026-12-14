@@ -70,6 +70,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Create](https://create.superai.sbs) - AI image and video generation platform.
+  - **Tags**: `Paid` `AI` `Image` `Video` `Text-to-Image` `Text-to-Video`
+  - **Pricing**: Paid, from ¥0.03/image, ¥0.20/s video
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
