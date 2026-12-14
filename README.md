@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Santa Says](https://personalizedsantavideo.io/) - Privacy-first 35mm-style personalized Santa videos where parents edit every word for free with pronunciation control, upload zero child photos, and pay once from $16.99 (no subscription).
+  - **Tags**: `Paid` `AI` `Video` `Personalized Video` `Holiday` `Family`
+  - **Pricing**: One-time from $16.99 (Free printable Christmas tools included)
+  - **Contact**: santa@personalizedsantavideo.io
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
