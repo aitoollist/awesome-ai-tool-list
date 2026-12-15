@@ -133,6 +133,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
  
   
   
+- [DUO AI](https://lastbastion-duoai-beta.website.yandexcloud.net/en.html) - Windows desktop workspace for comparing answers from multiple AI models, requesting cross-reviews, and organizing project tasks and notes.
+  - **Tags**: `Free` `Windows` `Desktop` `AI Assistant` `Productivity` `Model Comparison`
+  - **Pricing**: Free during public beta; third-party AI provider charges may apply
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
