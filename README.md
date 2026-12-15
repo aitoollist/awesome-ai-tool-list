@@ -166,3 +166,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [SASA](https://www.usesasa.com/) - AI-powered accounting
   - **Tags**: `Free` `Subscription` `AI` `Accoutning` `Bookkeeping` `Receipt Scanning` `Invoicing`
   - **Pricing**: Free tier, Premium
+
+- [LaunchFilter](https://launchfilter.com/) - Curated directory intelligence helping indie makers pick high-DR submission sites without forced backlinks.
+  - **Tags**: `Free` `SEO` `Directory` `SaaS` `Marketing`
+  - **Pricing**: Free
