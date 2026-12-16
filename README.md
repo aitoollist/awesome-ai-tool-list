@@ -100,6 +100,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `AI` `Learning` `Productivity` `Education`
   - **Pricing**: Free tier, Pro
 
+- [YouTubeTranscriptAPI](https://youtubetranscriptapi.com/?utm_source=aitoollist) - REST API that returns YouTube transcripts, search results, and channel or playlist video lists as clean JSON for apps and AI agents.
+  - **Tags**: `Freemium` `API` `YouTube` `Transcription` `Developer Tools`
+  - **Pricing**: Free tier (100 credits, no card), Paid plans
+
 - [Notion](https://www.notion.so) - An all-in-one workspace for notes, tasks, and collaboration.
   - **Tags**: `Free` `Subscription` `Productivity` `Notes` `Collaboration`
   - **Pricing**: Free, Subscription
