@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Kerox](https://kerox.ai) - Generate AI images and videos with Seedance, Seedream, Wan and LLMs via API, pay-as-you-go.
+  - **Tags**: `AI` `Image` `Video` `API` `Pay-as-you-go`
+  - **Pricing**: Pay-as-you-go
+  - **Contact**: https://x.com/za7tiiww
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
