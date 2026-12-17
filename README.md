@@ -92,6 +92,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [Biaowu AI](https://biaowuai.com) - AI tool for preparing and reviewing Chinese tender responses.
+  - `Freemium` `productivity` `tender documents` `Chinese`
+  - Extracts scoring criteria and qualification requirements from tender documents.
+    
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
