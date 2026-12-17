@@ -36,6 +36,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Premium
 
 ## Image & Art
+- [TrueDraft CAD](https://www.truedraftcad.com) - Free open-source (AGPL-3.0) browser 2D/3D floor plan CAD studio with AI sketch/PDF wall tracing, live Three.js cutaway, and Blueprint PDF, AutoCAD DXF, OBJ & STL exports.
+  - **Tags**: `Freemium` `Open Source` `AI` `CAD` `Design` `Architecture`
+  - **Pricing**: Free studio, optional one-time export packs ($9-$79)
+  - **Contact**: https://github.com/truedraftcad/truedraft-cad
 
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
