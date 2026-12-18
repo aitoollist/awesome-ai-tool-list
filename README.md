@@ -70,6 +70,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [Manye AI](https://manye.cc) - Online novel-to-comic creation workbench with 366 original comic styles, character consistency locking, 8-field storyboarding, and single-page regeneration.
+  - **Tags**: `Freemium` `AI` `Comics` `Storyboard` `Image`
+  - **Pricing**: Free trial credits; free no-login guides & MIT CLI
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
