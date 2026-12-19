@@ -130,9 +130,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Ourdia] (https://ourdia.com/) - Reclaim 5 hours per week
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
- 
-  
-  
+
+- [ShapePeek](https://shapepeek.com/) - Compare adult body proportions in 2D and 3D using height, weight, and measurements.
+  - **Tags**: `Freemium` `AI` `Health` `Fitness` `Visualization`
+  - **Pricing**: Free browser tools; one-time AI credit packs
+  - **Contact**: support@shapepeek.com
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
