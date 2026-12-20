@@ -134,7 +134,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   
   
 ## Writing
-
+[AwkwardReply AI](https://awkwardreply.io) - Free, no-signup AI text reply generator for awkward workplace, client, and personal messages, with 5 tones, screenshot reading, and 41 scenario guides.
+* Tags: Free AI Writing Communication Productivity
+* Pricing: Free
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
   - **Tags**: `Free` `AI` `Joke` `Humor` `Writing`
   - **Pricing**: Free
