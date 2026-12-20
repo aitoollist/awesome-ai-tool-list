@@ -130,6 +130,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Ourdia] (https://ourdia.com/) - Reclaim 5 hours per week
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
+
+- [ReMynd](https://remyndai.com) - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
+  - **Tags**: `Free` `AI` `Productivity` `Memory`
+  - **Pricing**: Free tier, Premium
  
   
   
