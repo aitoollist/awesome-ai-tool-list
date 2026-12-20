@@ -135,7 +135,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Open Source` `Freemium` `AI Agents` `Memory` `MCP` `Knowledge Graph` `Ontology` `Automation`
   - **Pricing**: Free hosted plan, Pro $20/workspace/month, BYOC Enterprise, Free self-host; pricing preview terms
   - **Contact**: https://x.com/bu7emba
-
+ 
+  
+  
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
