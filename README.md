@@ -35,6 +35,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Companion` `Mental Health`
   - **Pricing**: Free, Premium
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up needed, with free models S1 Mini, S1, S1 Pro, S2, Coder and S3 trained by Seb AI Inc (premium S4/S4.1). API: https://sebaioffical.lovable.app/api/sebaiapi, tools and reasoning supported.
+  - **Tags**: `Free` `AI` `Chatbot` `API`
+  - **Pricing**: Free, Premium
+
 ## Image & Art
 
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
