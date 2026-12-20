@@ -92,6 +92,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [OneClaw](https://www.oneclaw.net/) - A proactive personal AI assistant that remembers preferences and follows up on goals.
+  - **Tags**: `Paid` `Subscription` `AI` `Productivity` `Personal Assistant`
+  - **Pricing**: From $29.99/month
+  - **Contact**: support@oneclaw.net
+  
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
