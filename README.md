@@ -37,6 +37,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [DramaMint](https://dramamint.io/) - Turn a story idea into an AI short drama. Choose language, style, aspect ratio and duration; Free Creation offers video and image generation.
+  - **Tags**: `Paid` `AI` `Video` `Short Drama`
+  - **Pricing**: Credits
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
