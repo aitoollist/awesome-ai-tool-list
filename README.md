@@ -37,6 +37,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [Pixnova](https://www.pixnova.app/) - Pixnova provides AI image and video generation, photo tools, avatars, outfits and cutout features.
+  - **Tags**: `Freemium` `AI` `Image` `Video` `Photo Editing`
+  - **Pricing**: Free tier, paid plans
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
