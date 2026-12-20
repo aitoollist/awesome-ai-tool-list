@@ -133,6 +133,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
  
   
   
+- [KitKoi](https://kitkoi.com/) - Download creative skills for AI coding agents to build websites, presentations, graphics and video scripts.
+  - `Free/Premium` `AI agents` `design` `productivity`
+  - Preview finished designs and install free ZIP packages in Claude Code, Codex or Cursor.
+
 ## Writing
 
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
