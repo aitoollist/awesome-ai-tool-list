@@ -130,6 +130,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Ourdia] (https://ourdia.com/) - Reclaim 5 hours per week
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
+
+- [Lobu](https://lobu.ai) - Open-source context layer and ontology for AI agents that gives ChatGPT, Claude, Codex, and custom agents shared memory, live tools, and durable Automations; optional Mac app and Chrome extension connect local files and signed-in browser sessions.
+  - **Tags**: `Open Source` `Freemium` `AI Agents` `Memory` `MCP` `Knowledge Graph` `Ontology` `Automation`
+  - **Pricing**: Free hosted plan, Pro $20/workspace/month, BYOC Enterprise, Free self-host; pricing preview terms
+  - **Contact**: https://x.com/bu7emba
  
   
   
