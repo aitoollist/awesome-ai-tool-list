@@ -90,6 +90,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Voice` `Text-to-Speech`
   - **Pricing**: Free tier, Premium
 
+- [EZVideoTranslator](https://ezvideotranslator.com) - Browser-based AI video translator that dubs local MP4/MOV/MP3/WAV/M4A into 10 languages, separating speech from background music and mixing the new voice back onto the preserved music bed.
+  - **Tags**: `Free` `AI` `Video` `Dubbing` `Translation` `Voice`
+  - **Pricing**: Free 30-second preview, one-time credit packs, no subscription
+  - **Contact**: https://ezvideotranslator.com
+
 ## Productivity
 
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
