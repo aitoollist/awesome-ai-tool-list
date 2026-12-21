@@ -118,6 +118,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free tier, Basic, Pro, Enterprise
   - **Contact**: [https://x.com/leenyburger](https://x.com/leenyburger)
 
+- [Heaven](https://heaven.dev) - Fast, cheap, reliable sandboxes for agents.
+  - `Pay as you go` `sandboxes` `coding agents` `developer tools`
+  - Spin up 100 sandboxes from one snapshot to test 100 fixes in parallel.
+
 - [Pie Chart Maker](https://piechartmaker.site) - Create Free Pie Charts Instantly
   - **Tags**: `Free` `pie chart` `Productivity` `Business`
   - **Pricing**: Free
