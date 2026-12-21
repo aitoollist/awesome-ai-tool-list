@@ -92,6 +92,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [B2B Influencers](https://b2binfluencer.marketing/) - Compare B2B creators, newsletters and podcasts using AI summaries of their published work.
+  - `Free` `Research` `Marketing` `MCP`
+  - A read-only MCP server lets assistants search by topic and look up sponsor mentions.
+
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
