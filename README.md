@@ -92,6 +92,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [Drento](https://drento.app) - Turn a written brief into a consistent set of screens for a mobile or web app.
+  - `Paid` `UI design` `prototyping` `web design`
+  - Edit one screen at a time and export the layouts as HTML and CSS.
+
 - [Slax Note](https://note.slax.com) - Your AI-powered voice notes. Turn voice into text in seconds.
   - **Tags**: `Voice Notes` `Transcriber` `Fun tools`
   - **Pricing**: Free tier, Premium
