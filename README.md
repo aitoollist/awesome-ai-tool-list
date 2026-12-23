@@ -70,6 +70,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [AI Room Design](https://airoomdesign.page/) - Explore interior redesign ideas from a photo of your own room.
+  - `Freemium` `AI` `interior design` `image-to-image`
+  - Offers 30 styles and one free design without sign-up.
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
