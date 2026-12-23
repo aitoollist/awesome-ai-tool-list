@@ -37,6 +37,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [Unblurfy](https://unblurfy.com/) - AI photo enhancement tool that sharpens blurry images and improves text clarity.
+  - `Freemium` `image enhancement` `photo restoration`
+  - Supports JPG, PNG, WebP, and HEIC images.
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
