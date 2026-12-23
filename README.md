@@ -72,6 +72,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Audio & Speech
 
+- [BG Noise Remover](https://bgnoiseremover.com/) - Removes background noise and optional echo from speech recordings in audio and video.
+  - **Tags**: `AI` `Audio` `Noise Removal` `Video`
+  - **Pricing**: Free 30-second preview; paid full downloads
+
+
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
   - **Tags**: `Free` `Subscription` `AI` `Voice` `Text-to-Speech`
   - **Pricing**: Free tier, Premium
