@@ -37,6 +37,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [AI Zombie Film](https://aizombiefilm.com/) - Create a zombie-themed love story video from two photos.
+  - `Paid` `AI Video` `Creative`
+  - Produces a 25-second video with sound
+
+
 - [AI Image Generator](https://www.aiimagegenerator.org) - A free AI-powered text-to-image and image-to-image art generator.
   - **Tags**: `Free` `AI` `Image` `Text-to-Image` `Image-to-Image`
   - **Pricing**: Free
