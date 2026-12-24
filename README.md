@@ -130,6 +130,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Ourdia] (https://ourdia.com/) - Reclaim 5 hours per week
   - **Tags**: `FreeTrial` `Email`
   - **Pricing**: Paid
+
+- [Set to Send](https://settosend.com) - A social media scheduler with an MCP server: AI assistants such as Claude Code, Codex and Cursor can prepare posts in it, and a person approves each one before it goes out.
+  - **Tags**: `Free` `Subscription` `Social Media` `Scheduler` `MCP`
+  - **Pricing**: Free, Premium
  
   
   
