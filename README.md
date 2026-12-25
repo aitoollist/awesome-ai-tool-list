@@ -51,6 +51,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Freemium
 
 
+
+- [ModelRush](https://modelrush.ai/) - Hosted AI APIs for chat, image, video, and voice generation, with a browser playground for developers.
+  - `Paid` `API` `Chat` `Multimodal` `Developer Tools`
+  - OpenAI-compatible chat and model-specific media endpoints, billed through prepaid usage-based credits.
+
 ## Image & Art
 
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
