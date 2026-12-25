@@ -551,6 +551,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid` `UI design` `prototyping` `web design`
   - Edit one screen at a time and export the layouts as HTML and CSS.
 
+
+- [Jev Agent](https://jev-agent.com/) - Independent AI judgment service for scoring essays and resumes, with hosted MCP and REST access for agents.
+  - `Freemium` `AI` `Productivity` `Education` `MCP`
+  - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
