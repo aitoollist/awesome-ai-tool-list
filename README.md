@@ -262,6 +262,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free Trial` `AI` `Image Generation` `Product Photography` `E-Commerce`
   - **Pricing**: Free trial credits, then paid usage; separate free seller tools.
 
+
+- [MyPhotoAI](https://myphotoai.io/) - Turn your selfies into AI headshots and portraits.
+  - **Tags**: `Paid` `AI` `Headshots` `Portraits` `Image Generation`
+  - **Pricing**: 3 photos for US$5 or every photo from one shoot for US$10. No subscription.
+  - Choose from 142 looks across 7 categories, with up to 5 looks per shoot.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
