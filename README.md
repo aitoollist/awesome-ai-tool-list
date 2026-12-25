@@ -341,3 +341,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [FlexiAnalysis](https://flexianalysis.ai) - AI models publishing daily market forecasts across forex, commodities, indices, and crypto.
   - **Tags**: `Freemium` `AI` `Finance` `Forecasting` `Markets` `Trading`
   - **Pricing**: Free tier, Premium
+
+## Developer Tools
+- [PiCode AI](https://picode.ai/) - Multi-model API platform for developers and teams, with API key permissions, usage and cost tracking, and Claude Code/Codex setup guides.
+  - `Usage-based` `API` `Developer Tools` `Claude Code` `Codex`
+  - One API connects Claude, GPT, Gemini, DeepSeek, Grok, Kimi and other supported models.
