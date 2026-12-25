@@ -163,6 +163,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free
 
 ## Finance
+- [DeedArc MCP Server](https://deedarc.com/mcp/) - AI assistant tools for UK bridging finance quotes, deal evidence, lender-borrower workflows, and proposal comparison.
+  - `Free` `AI` `MCP` `Finance` `Bridging Finance`
+  - 20 live MCP tools connect assistants to indicative quotes, written proposals, document evidence, scenario calculations, and shared deal workflows.
 - [SASA](https://www.usesasa.com/) - AI-powered accounting
   - **Tags**: `Free` `Subscription` `AI` `Accoutning` `Bookkeeping` `Receipt Scanning` `Invoicing`
   - **Pricing**: Free tier, Premium
