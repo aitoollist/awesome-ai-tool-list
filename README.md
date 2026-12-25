@@ -236,6 +236,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free
   - **Feature**: Runs as a dependency-free Bash wrapper with separate local state for each profile
 
+
+- [Cactal](https://cactal.ai) - The website platform for AI agents.
+  - `Freemium` `AI agents` `MCP` `website builder` `developer tools`
+  - Versioned publishing with preview and rollback
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
