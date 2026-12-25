@@ -224,6 +224,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Freemium
   - **Contact**: BlaiseZiemehudfv@hotmail.com
 
+
+- [Reletter](https://aiedittextinimage.com/) - Detect and edit English and Chinese text in screenshots, menus, and product photos.
+  - `Freemium` `image editing` `OCR` `browser`
+  - Standard browser editing and watermarked previews are free. Clean PNG exports and optional Pro redraw use credits.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
