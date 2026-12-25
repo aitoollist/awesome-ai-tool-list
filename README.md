@@ -118,6 +118,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Guest trial and paid credit/membership options
   - **Contact**: cs@clearcrowds.com
 
+- [SellVivid](https://sellvivid.com/) - AI product photography for ecommerce sellers, generating listing-image sets and short product videos from a product photo.
+  - **Tags**: `Free Trial` `AI` `Image Generation` `Product Photography` `E-Commerce`
+  - **Pricing**: Free trial credits, then paid usage; separate free seller tools.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
