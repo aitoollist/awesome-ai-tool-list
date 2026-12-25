@@ -323,6 +323,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free tier, Pro
   - **Contact**: https://github.com/robertzengcn/aiFetchly
 
+
+- [agent-qa](https://vostride.com) - Web and mobile QA for coding agents, with reusable tests through a CLI, dashboard and MCP server.
+  - **Tags**: `Free` `AI` `Testing` `YAML` `MCP` `Development`
+  - **Pricing**: Free package (FSL-1.1-ALv2); model/API and external-service costs may apply.
+  - **Feature**: Advanced memidex memory retains validated application knowledge, with evidence-gated self-improvement.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
