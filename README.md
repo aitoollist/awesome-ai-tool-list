@@ -268,6 +268,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `CRM` `marketing` `MCP`
   - Monitor conversations, schedule approved LinkedIn posts, and track deals. The CRM and MCP connection are free. Pro is €99/month. [MCP guide](https://lead-scorer.com/docs/mcp) · [Outreach plugin](https://github.com/nymphar-ai/lead-scorer-plugin)
 
+
+- [BulkPublish](https://www.bulkpublish.com) - API and MCP server for AI-agent social media planning, scheduling, publishing, and analytics.
+  - **Tags**: `Social Media AI Scheduler` `Social Media Management` `Social Media Marketing` `API` `MCP`
+  - **Pricing**: Freemium
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
