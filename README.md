@@ -178,6 +178,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Freemium
   - **Contact**: contact@aipetgen.com
 
+- [LubanAI](https://lubanai.app) - AI product photos, background remover, upscaler and 20+ AI image, video and voice tools for online sellers.
+  - **Tags**: `Freemium` `AI` `Image` `E-commerce` `Product-Photo` `Background-Remover` `Upscaler`
+  - **Pricing**: Freemium
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
