@@ -488,6 +488,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Free/Premium` `video` `text-to-video` `productivity`
   - Edit the script, voice, captions, and timing before exporting an MP4 in multiple aspect ratios.
 
+
+- [Biaowu AI](https://biaowuai.com) - AI tool for preparing and reviewing Chinese tender responses.
+  - `Freemium` `productivity` `tender documents` `Chinese`
+  - Extracts scoring criteria and qualification requirements from tender documents.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
