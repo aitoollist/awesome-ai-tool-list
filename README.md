@@ -128,6 +128,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Guest trial and paid credit/membership options
   - **Contact**: cs@clearcrowds.com
 
+- [PhotoGenerAI](https://photogenerai.com/) - Create and edit AI photos in your browser from text prompts or uploaded images.
+  - **Tags**: `Freemium` `AI` `Image` `Photo Editing`
+  - **Pricing**: Freemium
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
