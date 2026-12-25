@@ -209,6 +209,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free
   - Refine edges with Erase and Restore brushes, then export a transparent PNG.
 
+- [AI Room Design](https://airoomdesign.page/) - Explore interior redesign ideas from a photo of your own room.
+  - `Freemium` `AI` `interior design` `image-to-image`
+  - Offers 30 styles and one free design without sign-up.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
