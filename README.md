@@ -307,6 +307,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Music` `Text-to-Song` `Lyrics`
   - **Pricing**: Freemium
 
+
+- [EZVideoTranslator](https://ezvideotranslator.com) - Browser-based AI video translator that dubs local MP4/MOV/MP3/WAV/M4A into 10 languages, separating speech from background music and mixing the new voice back onto the preserved music bed.
+  - **Tags**: `Free` `AI` `Video` `Dubbing` `Translation` `Voice`
+  - **Pricing**: Free 30-second preview, one-time credit packs, no subscription
+  - **Contact**: https://ezvideotranslator.com
+
 ## Video
 
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
