@@ -194,6 +194,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free Basic plan, paid individual and team plans
   - **Contact**: hello@swifly.me
 
+
+- [EaseVoice](https://www.easevoice.com/) - Browser-based AI voice studio for text-to-speech, authorized voice cloning and voice design.
+  - `Paid` `Free trial` `AI` `Voice` `Text-to-Speech`
+  - Supports solo narration and scripted dialogue; offers a one-time 1,000-character personal trial.
+
 ## Video
 
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
