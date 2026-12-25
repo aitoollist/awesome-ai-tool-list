@@ -182,6 +182,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Image` `E-commerce` `Product-Photo` `Background-Remover` `Upscaler`
   - **Pricing**: Freemium
 
+- [Fancy Cafe AI](https://aifancycafe.video/) - Turns one photo or two selfies into a 15-second cafe meme video.
+  - `Paid` `Image-to-Video` `Video` `Memes`
+  - Exports portrait or landscape clips in 480p or 720p using prepaid credits.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
