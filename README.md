@@ -429,6 +429,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Free` `AI` `Marketing` `Business`
   - The free initial report highlights practical opportunities to improve a business's website and local marketing.
 
+
+- [JobEmerge](https://www.jobemerge.work) - AI career copilot with job-fit testing, resume translation, and a Markdown resume editor.
+  - `Freemium` `career` `resume` `productivity`
+  - Supports 19 preset resume translation languages plus a custom option.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
