@@ -340,6 +340,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free package (FSL-1.1-ALv2); model/API and external-service costs may apply.
   - **Feature**: Advanced memidex memory retains validated application knowledge, with evidence-gated self-improvement.
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth clinical health Remote MCP server (12 read-only tools), 5 installable AI Agent `SKILL.md` skills, and 60 browser-private medical calculators.
+  - **Tags**: `Free` `AI` `MCP` `Skills` `Healthcare` `Open-Access`
+  - **Pricing**: Free (educational reference only, Zero-PHI)
+  - **Contact**: https://github.com/healthvietnam/healthvietnam.com
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
