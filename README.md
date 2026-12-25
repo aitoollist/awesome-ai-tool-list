@@ -208,6 +208,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `AI` `Developer Tools` `Performance` `Python` `Productivity`
   - **Pricing**: Free trial, Pro, Enterprise
 
+
+- [TypoGuard](https://typoguard.vip/) - AI-powered real-time spell check correction and grammar assistant for Google Chrome
+  - **Tags**: `Free` `AI` `Writing` `Productivity` `Education` `Spellcheck`
+  - **Pricing**: Free tier, Pro
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
