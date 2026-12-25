@@ -340,6 +340,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free package (FSL-1.1-ALv2); model/API and external-service costs may apply.
   - **Feature**: Advanced memidex memory retains validated application knowledge, with evidence-gated self-improvement.
 
+- [CorpusIQ](https://www.corpusiq.io/) - Connects 40+ business tools such as QuickBooks, Shopify, HubSpot and Google Analytics to AI assistants and returns source-cited answers.
+  - **Tags**: `Freemium` `AI` `MCP` `Business` `Data` `Productivity`
+  - **Pricing**: 30-day free trial (no credit card required); paid plans from $29.95/month
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
