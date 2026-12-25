@@ -198,6 +198,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `FreeTrial` `PowerPoint``Office Add In`
   - **Pricing**: Paid
   
+
+- [Codeflash](https://www.codeflash.ai/) - Codeflash.AI : Ship Blazing-Fast Python Code — Every Time.
+  - **Tags**: `AI` `Developer Tools` `Performance` `Python` `Productivity`
+  - **Pricing**: Free trial, Pro, Enterprise
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
