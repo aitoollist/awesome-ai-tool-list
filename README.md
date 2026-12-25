@@ -136,6 +136,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Image editing` `Design`
   - Six browser tools work without an account; AI editing uses credits or a Pro plan.
 
+
+- [FrameThrower](https://framethrower.ai) - AI-powered visual search for film stills, movie screenshots and cinematography references for inspiration, learning and faster filmmaking.
+  - `Freemium` `Visual Search` `Film Stills` `Cinematography`
+  - Organise references into lookbooks and export PDF boards; API, MCP server, npm SDK and ComfyUI integration available.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
