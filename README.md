@@ -234,6 +234,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Free` `AI` `Image` `Background Removal`
   - Runs U2-Netp with ONNX Runtime Web and exports transparent PNGs.
 
+
+- [BareFilm](https://barefilm.com) - Turns a single unedited selfie into authentic iPhone 26mm lifestyle and 35mm film portraits without glossy AI skin smoothing.
+  - **Tags**: `Freemium` `AI` `Image` `Portrait` `Photography`
+  - **Pricing**: Freemium (20 free credits on signup)
+  - **Contact**: Barrrrrt0909@163.com
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
