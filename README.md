@@ -186,6 +186,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid` `Image-to-Video` `Video` `Memes`
   - Exports portrait or landscape clips in 480p or 720p using prepaid credits.
 
+- [Ranch Brand Maker](https://ranchbrandmaker.com/) - Generate AI cattle-brand concepts from letters, numbers, symbols or an optional reference image.
+  - `Paid` `AI` `Image Generation` `Design`
+  - $9.90 once, tax included, for three concepts with transparent PNG downloads; no account or subscription.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
