@@ -403,6 +403,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free package (FSL-1.1-ALv2); model/API and external-service costs may apply.
   - **Feature**: Advanced memidex memory retains validated application knowledge, with evidence-gated self-improvement.
 
+
+- [Orkkid AI Citation Checker](https://orkkid.com/tools/ai-citation-checker) - Check whether ChatGPT and Perplexity cite your business for buyer questions, and which competitors they name instead.
+  - **Tags**: `Free` `AI` `SEO` `GEO` `Marketing`
+  - **Pricing**: Free
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
