@@ -477,6 +477,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `FreeTrial` `AI` `Coding` `Development`
   - **Pricing**: 14-day free trial, then $4.99/month
 
+
+- [vramfit](https://github.com/RoRoToCode/vramfit) - Estimate local LLM VRAM from a GGUF file header without downloading the weights; CLI and browser tool with JSON output.
+  - **Tags**: `Free` `Open Source` `AI` `LLM` `Developer Tools` `CLI` `VRAM` `GGUF`
+  - **Pricing**: Free
+  - **Contact**: https://www.roroto.com/tools/vramfit/
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
