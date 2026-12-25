@@ -263,6 +263,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Transcription` `Audio` `Productivity`
   - **Pricing**: Free daily use without signup; Pro subscription
 
+
+- [Vocal Separator](https://vocalseparator.com) - AI vocal and instrument separation with WAV stem downloads and a browser-based music practice workspace.
+  - `Freemium` `AI` `Audio` `Music` `Vocal Separation`
+  - Anonymous free use with daily limits; optional one-time $9.99 pack for 90 processing minutes.
+
 ## Video
 
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
