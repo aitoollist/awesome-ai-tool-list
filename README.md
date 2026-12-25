@@ -408,6 +408,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `AI` `SEO` `GEO` `Marketing`
   - **Pricing**: Free
 
+
+- [Ecommerce Data API](https://ecommercedataapi.com) - Structured Amazon research data for developers and AI agents through REST APIs, MCP and Agent Skills.
+  - **Tags**: `Paid` `API` `MCP` `AI Agents` `Ecommerce` `Research`
+  - **Pricing**: Paid
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
