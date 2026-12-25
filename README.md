@@ -96,6 +96,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits, Subscription
   - **Contact**: https://x.com/SzaboAkos01
 
+
+- [Moire Removal](https://moireremoval.com) - AI-powered moiré pattern removal tool that removes interference patterns from screen photos, scanned prints, and projector captures while preserving text and facial details.
+  - **Tags**: `Free` `Freemium` `AI` `Image Enhancement` `Photo Restoration`
+  - **Pricing**: Free tier, Credits system
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
