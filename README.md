@@ -240,6 +240,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Freemium (20 free credits on signup)
   - **Contact**: Barrrrrt0909@163.com
 
+
+- [AI Christmas](https://aichristmas.io/) - Combine 1 to 6 separate family and pet photos into one realistic Christmas portrait, printable 5x7 card, or 10-second holiday video.
+  - **Tags**: `Freemium` `AI` `Image` `Portrait` `Holiday-Card`
+  - **Pricing**: Free preview (no sign-up), one-time credit packs from $4.99
+  - **Contact**: mailto:support@aichristmas.io
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
