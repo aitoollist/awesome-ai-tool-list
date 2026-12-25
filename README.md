@@ -56,6 +56,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid` `API` `Chat` `Multimodal` `Developer Tools`
   - OpenAI-compatible chat and model-specific media endpoints, billed through prepaid usage-based credits.
 
+
+- [Communicate](https://communicate.so/) - AI customer support with knowledge-grounded answers, website chat, and human handoff.
+  - `Paid from $19/month` `AI` `chatbot` `customer-support`
+  - Shared inbox supports human handoff from the website chat widget.
+
 ## Image & Art
 
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
