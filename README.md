@@ -229,6 +229,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `image editing` `OCR` `browser`
   - Standard browser editing and watermarked previews are free. Clean PNG exports and optional Pro redraw use credits.
 
+
+- [ALink Background Remover](https://tools.alinkgram.com/remove-background/) - Free browser-based AI background removal for product photos and other single-subject images.
+  - `Free` `AI` `Image` `Background Removal`
+  - Runs U2-Netp with ONNX Runtime Web and exports transparent PNGs.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
