@@ -194,6 +194,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid` `AI` `Image Generation` `Design`
   - $9.90 once, tax included, for three concepts with transparent PNG downloads; no account or subscription.
 
+- [Vynyo](https://vynyo.com/) - Browser-based AI creative studio for hairstyle and hair-color previews, image generation and editing, product photography, image translation, and video creation.
+  - **Tags**: `Freemium` `AI` `Image` `Video` `Hair Try-On`
+  - **Pricing**: Free, Credits system
+  - **Contact**: https://x.com/WZhou66454
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
