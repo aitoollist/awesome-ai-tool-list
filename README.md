@@ -295,6 +295,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Social Media AI Scheduler` `Social Media Management` `Social Media Marketing` `API` `MCP`
   - **Pricing**: Freemium
 
+
+- [Hellomatik](https://hellomatik.com) - AI agents that prepare a company's decisions from one blueprint of its data, procedures and formulas.
+  - **Tags**: `AI` `Agents` `Productivity` `Business`
+  - **Pricing**: Paid
+  - **Contact**: https://x.com/hellomatik
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
