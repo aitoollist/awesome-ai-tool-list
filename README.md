@@ -218,6 +218,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Image-to-Video` `Text-to-Video`
   - **Pricing**: Introductory credits, then credit-based plans
 
+
+- [LayerGrab](https://layergrab.com) - Split any image into editable layers in your browser. Freemium AI cutouts and layer export for social posts, ads, ecommerce, and design work — no desktop install.
+  - **Tags**: `Freemium` `AI` `Image` `Design` `Layers` `Cutout`
+  - **Pricing**: Freemium
+  - **Contact**: BlaiseZiemehudfv@hotmail.com
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
