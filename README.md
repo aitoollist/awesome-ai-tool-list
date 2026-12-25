@@ -70,6 +70,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Credits system
   - **Contact**: https://x.com/alttextlab
 
+- [EveryGen AI](https://everygen-ai.com) - All-in-one AI creative studio for guided multi-clip videos via [AI Video Wizard](https://everygen-ai.com/wizard), consistent stories with the [AI Kids Video Generator](https://everygen-ai.com/ai-kids-video-generator), and 300 DPI KDP PDFs from the [AI Coloring Book Generator](https://everygen-ai.com/ai-coloring-book-generator), plus 13 free browser tools and an [MCP server](https://everygen-ai.com/mcp).
+  - **Tags**: `Freemium` `AI` `Video` `Image` `Animation` `Coloring Book` `MCP`
+  - **Pricing**: Free plan (12 trial credits), Subscription, Credits system
+  - **Contact**: support@everygen-ai.com
+
 ## Audio & Speech
 
 - [ElevenLabs](https://elevenlabs.io) - Advanced AI voice synthesis and cloning.
