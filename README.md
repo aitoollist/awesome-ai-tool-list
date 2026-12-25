@@ -434,6 +434,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `career` `resume` `productivity`
   - Supports 19 preset resume translation languages plus a custom option.
 
+
+- [easi.run](https://easi.run) - Self-hosted Chrome for AI agents via MCP or REST, with live human takeover for sign-ins and approvals.
+  - **Tags**: `Free` `Open Source` `AI Agents` `Browser Automation` `MCP`
+  - **Pricing**: Free AGPL-3.0-only software; own Linux/Docker server and agent/model costs are separate.
+  - **Contact**: https://x.com/jul1anodev
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
