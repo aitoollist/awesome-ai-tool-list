@@ -455,6 +455,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `agent-skills` `developer-tools` `productivity`
   - Browse and reuse AI skills and workflows in one library.
 
+
+- [RoamSEO](https://roamseo.com) - SEO data for small teams and AI agents: keyword volumes, backlinks, daily rank tracking and site audits, in a web app or over MCP.
+  - **Tags**: `Freemium` `SEO` `Marketing` `MCP`
+  - **Pricing**: Free tools, plans from $10 a month
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
