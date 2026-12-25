@@ -355,6 +355,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [MartLLM](https://martllm.com) - One prepaid API key and hosted MCP server for 572 video output models and its image, music and speech catalogue, with the price of a job quoted before it runs.
+  - **Tags**: `Paid` `AI` `Video` `Image` `API` `MCP`
+  - **Pricing**: Prepaid balance, $5 minimum top-up, no free credit; price tools on the keyless `/mcp/public` endpoint cost nothing
+  - **Contact**: https://martllm.com/docs/mcp
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
