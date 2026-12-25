@@ -169,6 +169,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Verified new accounts receive 10 welcome credits for one preview; additional one-time credit packs start at $4.99.
   - **Contact**: https://aihairstylefit.com/about
 
+- [Profilfoto KI](https://www.profilfoto-ki.de) - Creates professional profile and job-application photos from a selfie for German applications, LinkedIn and business profiles.
+  - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
+  - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
@@ -210,6 +214,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
   - **Tags**: `Freemium` `AI` `Video` `Avatar Video` `Social Media`
   - **Pricing**: Free signup credits, paid plans
+
+- [AICar Video](https://aicarvideo.com) - Turns a car dealer's listing photos into a roughly 20-second vertical video for the listing and social posts.
+  - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
+  - **Pricing**: First sample free with watermark, clean file from $59
 
 ## Productivity
 
@@ -384,6 +392,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `AI` `Detection` `Writing`
   - **Pricing**: Free
   - Checks observable Unicode watermark signals and non-conclusive style clues; cannot prove authorship.
+
+- [KI-Lebenslauf](https://ki-lebenslauf.de) - Drafts a German job application from an existing CV and links each sentence to the place in the CV it comes from.
+  - **Tags**: `Freemium` `AI` `Resume` `Cover Letter` `Job Applications`
+  - **Pricing**: First application free, then from 9.90 EUR one-time, no subscription
 
 ## Finance
 - [SASA](https://www.usesasa.com/) - AI-powered accounting
