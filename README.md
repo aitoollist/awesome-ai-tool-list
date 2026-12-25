@@ -413,6 +413,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Paid` `API` `MCP` `AI Agents` `Ecommerce` `Research`
   - **Pricing**: Paid
 
+
+- [FlashCrafter Growth Brief](https://www.flashcrafter.ai/growth-brief) - AI-assisted website and local marketing assessment for local service businesses.
+  - `Free` `AI` `Marketing` `Business`
+  - The free initial report highlights practical opportunities to improve a business's website and local marketing.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
