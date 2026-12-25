@@ -230,6 +230,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `AI` `Writing` `Productivity` `Education` `Spellcheck`
   - **Pricing**: Free tier, Pro
 
+
+- [codex-profiles](https://github.com/Ducksss/codex-profiles) - Manage named Codex CLI homes and separate ChatGPT Desktop windows without copying tokens.
+  - **Tags**: `Free` `Open Source` `Developer Tools` `Codex` `ChatGPT`
+  - **Pricing**: Free
+  - **Feature**: Runs as a dependency-free Bash wrapper with separate local state for each profile
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
