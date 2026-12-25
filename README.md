@@ -61,6 +61,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid from $19/month` `AI` `chatbot` `customer-support`
   - Shared inbox supports human handoff from the website chat widget.
 
+
+- [Tasda](https://tasda.com) - Discover, chat with and create human-designed AI representatives with their own personality, knowledge and voice.
+  - **Tags**: `Freemium` `Subscription` `AI` `Chatbot` `Voice` `No-code`
+  - **Pricing**: Free starter credits, Tasda Plus $8.99/month
+  - **Contact**: https://x.com/tasdacom
+
 ## Image & Art
 
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
