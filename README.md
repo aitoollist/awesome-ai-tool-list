@@ -301,6 +301,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Paid
   - **Contact**: https://x.com/hellomatik
 
+
+- [Kepler CRM](https://keplercrm.com) - Recruitment CRM and ATS helping recruitment agencies manage candidates, clients, jobs and recruiting pipelines with AI-assisted workflows.
+  - `Paid with free trial` `AI` `Recruitment` `CRM` `ATS`
+  - Manages candidates, clients, jobs and recruiting pipelines in one hosted platform.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
