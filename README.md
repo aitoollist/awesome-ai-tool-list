@@ -67,6 +67,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free starter credits, Tasda Plus $8.99/month
   - **Contact**: https://x.com/tasdacom
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat, no sign-up, with free models S1 Mini/S1/S1 Pro/S2/Coder/S3 plus premium S4/S4.1, API available, tools and reasoning supported, all models trained by Seb AI Inc.
+  - **Tags**: `Free` `AI` `Chatbot`
+  - **Pricing**: Free, Premium
+
 ## Image & Art
 
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
