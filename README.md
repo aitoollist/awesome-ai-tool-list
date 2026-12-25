@@ -67,6 +67,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free starter credits, Tasda Plus $8.99/month
   - **Contact**: https://x.com/tasdacom
 
+
+- [Translator Max](https://www.translatormax.com/) - Free AI-powered online translator with 60+ languages, auto-detect, 100+ specialized translators and 100+ text tools.
+  - **Tags**: `Freemium` `AI` `Translation` `Productivity` `Language`
+  - **Pricing**: Free, Freemium
+  - **Contact**: https://github.com/mymark21/translator-max
+
 ## Image & Art
 
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
