@@ -112,6 +112,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free Trial` `Subscription` `AI` `Image-to-3D` `Text-to-3D` `3D Model` `STL` `GLB`
   - **Pricing**: Free trial credits, paid credit packs and subscriptions
 
+
+- [ClearCrowds](https://www.clearcrowds.com) - AI photo cleanup and image editing app for removing crowds, objects, clutter, glasses, and glare from photos.
+  - **Tags**: `Freemium` `AI` `Photo cleanup` `Image editing` `Object removal`
+  - **Pricing**: Guest trial and paid credit/membership options
+  - **Contact**: cs@clearcrowds.com
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
