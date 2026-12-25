@@ -173,6 +173,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Free download / Paid Pro` `Photo Editing` `iOS` `Android`
   - Film, digicam, VHS and direct-flash looks; some effects and clean exports require Pro, and AI results vary.
 
+- [AIPetGen](https://aipetgen.com) - AIPetGen turns a photo of your dog, cat, or other pet, or a written description, into a new picture or a short animation.
+  - **Tags**: `Freemium` `AI` `Image` `Pet` `Text-to-Image` `Image-to-Image` `Animation`
+  - **Pricing**: Freemium
+  - **Contact**: contact@aipetgen.com
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
