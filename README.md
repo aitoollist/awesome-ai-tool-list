@@ -107,6 +107,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free tier, Premium
   - **Contact**: cs@aurcue.com
 
+
+- [Image3D](https://image3d.io/) - Browser-based AI image and text to 3D model generator with 3D preview and GLB, OBJ, STL, and PLY export.
+  - **Tags**: `Free Trial` `Subscription` `AI` `Image-to-3D` `Text-to-3D` `3D Model` `STL` `GLB`
+  - **Pricing**: Free trial credits, paid credit packs and subscriptions
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
