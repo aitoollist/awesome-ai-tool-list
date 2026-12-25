@@ -551,6 +551,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid` `UI design` `prototyping` `web design`
   - Edit one screen at a time and export the layouts as HTML and CSS.
 
+
+- [AI Agency Search](https://aiagencysearch.com/) - Free directory for finding AI agencies by service and city.
+  - `Free` `directory` `AI agencies` `AI consulting`
+  - Each listing shows the services, location, team size and hourly rate the agency entered.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
