@@ -268,6 +268,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Audio` `Music` `Vocal Separation`
   - Anonymous free use with daily limits; optional one-time $9.99 pack for 90 processing minutes.
 
+
+- [Melyx AI](https://melyx.ai/) - Melyx AI is a free AI music generator that turns text into original songs with custom lyrics, styles, and instrumental options.
+  - **Tags**: `Freemium` `AI` `Music` `Text-to-Song` `Lyrics`
+  - **Pricing**: Freemium
+
 ## Video
 
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
