@@ -132,6 +132,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Image` `Photo Editing`
   - **Pricing**: Freemium
 
+- [EasePaint](https://easepaint.com/) - Browser-based image toolkit with AI object and background removal, ID photos and free everyday image utilities.
+  - `Freemium` `AI` `Image editing` `Design`
+  - Six browser tools work without an account; AI editing uses credits or a Pro plan.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
