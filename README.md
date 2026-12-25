@@ -258,6 +258,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid` `Free trial` `AI` `Voice` `Text-to-Speech`
   - Supports solo narration and scripted dialogue; offers a one-time 1,000-character personal trial.
 
+
+- [Audien](https://audien.to/) - Turns audio and video recordings into speaker-aware transcripts, meeting notes, summaries, and subtitles linked to their source timestamps.
+  - **Tags**: `Freemium` `AI` `Transcription` `Audio` `Productivity`
+  - **Pricing**: Free daily use without signup; Pro subscription
+
 ## Video
 
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
