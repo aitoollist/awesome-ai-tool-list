@@ -252,6 +252,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free preview (no sign-up), one-time credit packs from $4.99
   - **Contact**: mailto:support@aichristmas.io
 
+
+- [Unblurfy](https://unblurfy.com/) - AI photo enhancement tool that sharpens blurry images and improves text clarity.
+  - `Freemium` `image enhancement` `photo restoration`
+  - Supports JPG, PNG, WebP, and HEIC images.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
