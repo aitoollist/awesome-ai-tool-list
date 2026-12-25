@@ -169,6 +169,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Verified new accounts receive 10 welcome credits for one preview; additional one-time credit packs start at $4.99.
   - **Contact**: https://aihairstylefit.com/about
 
+- [ClearBG](https://greatwork.company/tools/clearbg?ref=aitoollist) - ClearBG removes the background from a photo and returns a transparent PNG.
+  - `Paid` `image editing` `background removal` `web`
+  - Preview before you buy, credit packs from $4.99, no subscription.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
