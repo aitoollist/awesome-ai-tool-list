@@ -169,6 +169,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Verified new accounts receive 10 welcome credits for one preview; additional one-time credit packs start at $4.99.
   - **Contact**: https://aihairstylefit.com/about
 
+- [Lookslate](https://lookslate.com/ai-makeup-try-on) - Explore six makeup styles through a free quiz with fictional AI-model examples and three practical steps.
+  - `Free sample quiz` `beauty` `makeup` `style inspiration`
+  - Public examples use pre-generated fictional portraits; they do not generate from the visitor’s own photo.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
