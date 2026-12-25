@@ -323,6 +323,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free 30-second preview, one-time credit packs, no subscription
   - **Contact**: https://ezvideotranslator.com
 
+
+- [SkipCalls](https://skipcalls.com) - AI receptionist for service businesses that answers calls, captures leads, books appointments, and transfers callers.
+  - `Subscription` `AI` `Voice` `Business`
+  - Works with an existing business phone number and provides call summaries on web, iOS, and Android.
+
 ## Video
 
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
