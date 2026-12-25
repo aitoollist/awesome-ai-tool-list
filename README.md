@@ -146,6 +146,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `Visual Search` `Film Stills` `Cinematography`
   - Organise references into lookbooks and export PDF boards; API, MCP server, npm SDK and ComfyUI integration available.
 
+
+- [LumiYing](https://lumiying.com/) - Create AI videos and images from text, image, audio, and video references in one workspace.
+  - **Tags**: `Paid` `AI` `Image` `Video` `Multimodal`
+  - **Pricing**: Credits system
+  - **Contact**: https://x.com/LumiYing_AI
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
