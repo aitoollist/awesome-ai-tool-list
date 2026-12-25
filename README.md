@@ -450,6 +450,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free AGPL-3.0-only software; own Linux/Docker server and agent/model costs are separate.
   - **Contact**: https://x.com/jul1anodev
 
+
+- [SkillHey](https://skillhey.com) - Curated library of reusable AI skills and workflows for creative and development work.
+  - `Freemium` `agent-skills` `developer-tools` `productivity`
+  - Browse and reuse AI skills and workflows in one library.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
