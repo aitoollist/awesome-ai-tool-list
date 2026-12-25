@@ -499,6 +499,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `productivity` `tender documents` `Chinese`
   - Extracts scoring criteria and qualification requirements from tender documents.
 
+
+- [KitKoi](https://kitkoi.com/) - Download creative skills for AI coding agents to build websites, presentations, graphics and video scripts.
+  - `Free/Premium` `AI agents` `design` `productivity`
+  - Preview finished designs and install free ZIP packages in Claude Code, Codex or Cursor.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
