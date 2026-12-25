@@ -268,6 +268,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: 3 photos for US$5 or every photo from one shoot for US$10. No subscription.
   - Choose from 142 looks across 7 categories, with up to 5 looks per shoot.
 
+
+- [Profilfoto KI](https://www.profilfoto-ki.de) - Creates professional profile and job-application photos from a selfie for German applications, LinkedIn and business profiles.
+  - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
+  - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
@@ -344,6 +349,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `OCR` `Video` `Subtitles` `API` `MCP`
   - **Pricing**: Free tier, paid plans
   - **Feature**: Batch OCR API v1 with XLSX/JSONL export and a local stdio MCP server.
+
+
+- [AICar Video](https://aicarvideo.com) - Turns a car dealer's listing photos into a roughly 20-second vertical video for the listing and social posts.
+  - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
+  - **Pricing**: First sample free with watermark, clean file from $59
 
 ## Productivity
 
@@ -590,6 +600,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Content Shape Checker](https://aivisibilitycensus.com/content-shape-checker/) - A free AI writing checker that runs four tested checks for AI patterns, quotes each flagged sentence with a fix, and needs no signup. The text never leaves your browser.
   - **Tags**: `Free` `AI` `GEO` `AI Writing Checker` `SEO Research` `AI Search Visibility` `Open Data`
   - **Pricing**: Free
+
+
+- [KI-Lebenslauf](https://ki-lebenslauf.de) - Drafts a German job application from an existing CV and links each sentence to the place in the CV it comes from.
+  - **Tags**: `Freemium` `AI` `Resume` `Cover Letter` `Job Applications`
+  - **Pricing**: First application free, then from 9.90 EUR one-time, no subscription
 
 ## Finance
 - [SASA](https://www.usesasa.com/) - AI-powered accounting
