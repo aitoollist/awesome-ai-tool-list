@@ -329,6 +329,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Avatar Video` `Social Media`
   - **Pricing**: Free signup credits, paid plans
 
+- [NeuLume OCR](https://ocr.neulume.ai/en/) - Extracts burned-in (hard) subtitles and on-screen text from video frames with SRT/WebVTT export, plus batch OCR for up to 1,000 images.
+  - **Tags**: `Freemium` `AI` `OCR` `Video` `Subtitles` `API` `MCP`
+  - **Pricing**: Free tier, paid plans
+  - **Feature**: Batch OCR API v1 with XLSX/JSONL export and a local stdio MCP server.
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
