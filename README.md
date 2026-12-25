@@ -204,6 +204,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid` `Freemium` `ai-video` `holiday` `personalized-video`
   - One-time pricing from $7.99 with no subscription, plus a free 9:16 storybook Santa greeting option
 
+- [Photo Tool Shed AI Background Remover](https://phototoolshed.com/background-remover/) - Removes photo backgrounds locally in the browser using an AI model.
+  - **Tags**: `Free` `AI` `Image` `Background Removal`
+  - **Pricing**: Free
+  - Refine edges with Erase and Restore brushes, then export a transparent PNG.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
