@@ -306,6 +306,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Paid with free trial` `AI` `Recruitment` `CRM` `ATS`
   - Manages candidates, clients, jobs and recruiting pipelines in one hosted platform.
 
+
+- [aiFetchly](https://www.aifetchly.com) - Open-source desktop AI agent for business automation — lead generation, knowledge-library RAG, outreach, and scheduled workflows.
+  - **Tags**: `Freemium` `AI` `AI Agents` `Automation` `Productivity` `Open Source`
+  - **Pricing**: Free tier, Pro
+  - **Contact**: https://github.com/robertzengcn/aiFetchly
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
