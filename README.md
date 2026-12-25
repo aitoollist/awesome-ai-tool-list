@@ -101,6 +101,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Freemium` `AI` `Image Enhancement` `Photo Restoration`
   - **Pricing**: Free tier, Credits system
 
+
+- [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant for color analysis, outfit upgrades, hairstyles, glasses, and daily style decisions from a photo.
+  - **Tags**: `Freemium` `AI` `Image` `Personal Styling` `Fashion Tech` `Beauty Tech`
+  - **Pricing**: Free tier, Premium
+  - **Contact**: cs@aurcue.com
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
