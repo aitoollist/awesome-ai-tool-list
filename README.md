@@ -169,6 +169,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Verified new accounts receive 10 welcome credits for one preview; additional one-time credit packs start at $4.99.
   - **Contact**: https://aihairstylefit.com/about
 
+- [Stunna](https://stunna-app.com/) - AI photo editor for iPhone and Android that restyles existing photos with camera-inspired looks and lighting edits.
+  - `Free download / Paid Pro` `Photo Editing` `iOS` `Android`
+  - Film, digicam, VHS and direct-flash looks; some effects and clean exports require Pro, and AI results vary.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
