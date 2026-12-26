@@ -273,6 +273,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
   - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
 
+- [imov.dev](https://imov.dev/) - All-in-one AI studio for generating videos, images, and music from text or image prompts.
+  - **Tags**: `Freemium` `AI` `Text to Image` `Image to Video` `AI Music`
+  - **Pricing**: Pay-as-you-go credit packs from $9 one-time
+  - **Contact**: https://x.com/WZhou66454
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
