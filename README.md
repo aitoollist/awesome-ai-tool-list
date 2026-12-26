@@ -437,7 +437,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 
 - [TypoGuard](https://typoguard.vip/) - AI-powered real-time spell check correction and grammar assistant for Google Chrome
-  - **Tags**: `Free` `AI` `Writing` `Productivity` `Education` `Spellcheck`
+  - **Tags**: `Free` `AI` `Writing` `writing` `Education` `Spellcheck`
   - **Pricing**: Free tier, Pro
 
 
@@ -555,7 +555,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [Jev Agent](https://jev-agent.com/) - Independent AI judgment service for scoring essays and resumes, with hosted MCP and REST access for agents.
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
-
+    
+- [CloudInvent](https://www.cloudinvent.co/) - AI-powered FinOps and cloud cost management platform helping businesses optimize, monitor, and govern cloud spending across AWS, Azure, and GCP.
+  - `AI` `FinOps` `Cloud Cost Management` `Cloud Optimization` `Multi-Cloud`
+  - Provides 200+ explainable optimization recommendations, automated resource tagging, cost allocation, anomaly detection, cloud cost forecasting, and rightsizing recommendations. Offers a 21-day free proof of concept.
+    
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
