@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [OmniDoc](https://omnidoc.top/) - Translates PDF, Word, PowerPoint, Excel, EPUB, and LaTeX files across 200+ languages while preserving tables, formulas, and original layout.
+  - **Tags**: `Freemium` `AI` `Translation` `Productivity` `PDF` `MCP` `API`
+  - **Pricing**: Free tier, paid plans
+  - **Feature**: Paired with free offline desktop editors (pure-Rust PDF engine), Python/Rust SDKs, and a 44-tool MCP server for AI agents.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
