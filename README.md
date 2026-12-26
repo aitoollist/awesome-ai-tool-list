@@ -273,6 +273,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
   - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
 
+- [TapTo3D](https://tapto3d.com/) - Browser studio that generates 3D models from images or text and turns photos into printable STL reliefs.
+  - **Tags**: `Freemium` `AI` `3D` `Image to 3D` `Text to 3D` `STL`
+  - **Pricing**: Free local tools; one-time $4.90 pack adds 40 credits for cloud generation
+  - **Contact**: https://x.com/WZhou66454
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
