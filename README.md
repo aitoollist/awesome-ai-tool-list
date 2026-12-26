@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [AITools](https://allaitools.app/) - Curated, editorially reviewed directory of 100+ AI tools across 18 categories with verified pricing tiers, local screenshots, and side-by-side comparisons.
+  - **Tags**: `Free` `AI` `Directory` `Productivity` `Comparisons`
+  - **Pricing**: Free (no account required)
+  - **Contact**: contact@allaitools.app
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
