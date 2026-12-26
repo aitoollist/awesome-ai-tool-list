@@ -618,3 +618,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [FlexiAnalysis](https://flexianalysis.ai) - AI models publishing daily market forecasts across forex, commodities, indices, and crypto.
   - **Tags**: `Freemium` `AI` `Finance` `Forecasting` `Markets` `Trading`
   - **Pricing**: Free tier, Premium
+- [Unhidea](https://unhidea.com/en/) - Independent institutional research commentary, multi-bank briefings, and live market intelligence desks with a read-only Finance MCP server.
+  - **Tags**: `Freemium` `AI` `Finance` `Equity Research` `MCP` `Market Intelligence`
+  - **Pricing**: Freemium (free public briefs & desks; paid membership)
+  - **Contact**: https://x.com/Unhidea
