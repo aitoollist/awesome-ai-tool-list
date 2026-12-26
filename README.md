@@ -355,6 +355,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [Somora](https://somora.media) - AI music platform with Kassio Studio, a browser DAW free for registered users.
+  - `Freemium` `music` `online-daw` `audio-editor`
+  - Import audio, edit piano-roll notes and drums, save projects to the account and export WAV.
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
