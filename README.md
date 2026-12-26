@@ -357,6 +357,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [VettGrid](https://vettgrid.com/) - Side-by-side AI tool comparison matrix and verified pricing-change ledger powered by automated pricing-page snapshots.
+  - `Free` `ai-comparison` `pricing` `developer-tools`
+  - Tracks 258+ priced AI tools, 451+ logged checks, and 89+ live /vs/ breakdowns (plus a live pricing-change ledger at https://vettgrid.com/pricing-changes)
+
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
