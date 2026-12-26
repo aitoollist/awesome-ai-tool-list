@@ -556,6 +556,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [VidTidy](https://vidtidy.cn) - AI video subtitle and watermark remover with HD restoration and transcript extraction (Chinese site).
+  - **Tags**: `Freemium` `AI` `Video` `Subtitles`
+  - **Pricing**: Freemium (50 free credits on signup)
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
