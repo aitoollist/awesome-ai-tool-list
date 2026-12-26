@@ -618,3 +618,6 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [FlexiAnalysis](https://flexianalysis.ai) - AI models publishing daily market forecasts across forex, commodities, indices, and crypto.
   - **Tags**: `Freemium` `AI` `Finance` `Forecasting` `Markets` `Trading`
   - **Pricing**: Free tier, Premium
+- [Shuka Planet](https://shukaplanet.com/) - Compares public prices for AI subscriptions such as ChatGPT Plus, Claude and Gemini across sellers, labelled by fulfilment type and warranty.
+  - **Tags**: `Free` `AI` `Finance` `Price Comparison` `Subscriptions`
+  - **Pricing**: Free
