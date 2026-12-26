@@ -556,6 +556,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [AI Webcatalog](https://ai-webcatalog.space/ru) - Russian-language AI tools directory with verified pricing, payment methods, platform filters, and alternatives.
+  - `Free` `AI` `Directory` `Productivity` `Pricing`
+  - Free tool submissions available at https://ai-webcatalog.space/ru/submit.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
