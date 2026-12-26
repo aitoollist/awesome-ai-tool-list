@@ -357,6 +357,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [SoftWexa](https://www.softwexa.com) - Microsoft Dynamics 365 F&O extensions, ERP/CRM integrations and factory shop-floor software, with AI-assisted data flows via Azure Functions, Power Platform and OData connectors.
+  - **Tags**: `Paid` `ERP` `CRM` `Integration` `Automation` `Microsoft Dynamics 365`
+  - **Pricing**: Project-based (from $5,000); free guided demo
+  - **Contact**: https://x.com/softwexa_com
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
