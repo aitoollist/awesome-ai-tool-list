@@ -355,6 +355,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [YHZ.IO](https://yhz.io) - AI music studio for creating songs from prompts or lyrics, making cover arrangements, separating stems, and reusing voices.
+  - **Tags**: `Paid` `Subscription` `AI` `Music` `Song Generation` `Stem Separation` `Voice Models`
+  - **Pricing**: Subscriptions, one-time credit packs
+  - **Contact**: https://x.com/WZhou66454
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
