@@ -341,6 +341,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Video
 
+- [Nene Video](https://nene.video/) - Browser-based AI motion graphics maker and website-to-video generator exporting 60fps MP4 with no login, no credit card, and no subscription required.
+  - **Tags**: `One-time Payment` `No Login` `AI` `Video` `Motion Graphics`
+  - **Pricing**: Free preview; one-time credit packs from $9.90 (150 credits)
+  - **Contact**: submit@nene.video
+
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
   - **Tags**: `Freemium` `AI` `Video` `Avatar Video` `Social Media`
   - **Pricing**: Free signup credits, paid plans
