@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [Apidly Cloud](https://apidly.com/?utm_source=aitoollist.org&utm_medium=directory&utm_campaign=dir_2612) - Managed GPU servers for AI, billed by the second from prepaid credit, with templates for ComfyUI, vLLM and Jupyter, a REST API, CLI and MCP server.
+  - **Tags**: `Paid` `GPU Cloud` `AI Infrastructure` `Developer Tools`
+  - **Pricing**: Prepaid credit, top-ups from $10
+  - **Contact**: hello@apidly.com
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
