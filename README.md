@@ -273,6 +273,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
   - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
 
+- [TurnaroundGen](https://turnaroundgen.com) - Browser-based orthographic 3-view character turnaround generator (Front, Side, Back PNGs) and free no-login reference sheet builder for character designers, OC creators, comic artists, and Blender 3D modelers.
+  - **Tags**: `Freemium` `AI` `Image Generation` `Character Design` `Game Dev` `Blender`
+  - **Pricing**: Free Sheet Builder (no sign-in) + 1 free AI 3-view sheet; one-time credit packs from $9 (no subscriptions)
+  - **Feature**: Exports Presentation Sheets (PNG/PDF) and equal-height Blender Blueprint ZIPs ready for Image Empties.
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
