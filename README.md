@@ -357,6 +357,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [58q8](https://58q8.com/cn-direct?utm_source=aitoollist&utm_medium=directory&utm_campaign=58q8-promotion) - Free AI-tool navigation site (homepage lists 1,294 sites); /cn-direct verifies 10 tools usable in mainland China (verified 2026-12-17) and /scenes offers 24 task-based workflow packs.
+  - **Tags**: `Free` `AI` `Productivity` `Directory`
+  - **Pricing**: Free
+
+
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
