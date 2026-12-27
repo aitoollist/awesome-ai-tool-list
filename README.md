@@ -355,6 +355,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+
+- [Make Me Rap](https://makemerap.com) - Turn any portrait photo and custom lyrics into a lip-synced AI rap music video gift.
+  - **Tags**: `AI` `Audio` `Music` `Video` `Pay-per-use`
+  - **Pricing**: Free rehearsal previews, Pay-per-video
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
