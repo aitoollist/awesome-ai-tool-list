@@ -355,6 +355,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [RefVid](https://refvid.com/?utm_source=aitoollist&utm_medium=directory) - Reference-to-video studio: save a product or character from 1–10 photos once, then generate 3–30 second AI videos on Kling 4 in which the label, shape and face stay the same in every shot.
+  - **Tags**: `Freemium` `AI` `Video` `Product Video` `Character Consistency` `E-Commerce`
+  - **Pricing**: Free 4-second video after a one-time $0 card check, credit packs from $9.90, plans from $10/month
+  - **Feature**: Runs on Kling 4 by default, with 14 video models one tap away; failed videos are refunded automatically.
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
