@@ -618,3 +618,6 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [FlexiAnalysis](https://flexianalysis.ai) - AI models publishing daily market forecasts across forex, commodities, indices, and crypto.
   - **Tags**: `Freemium` `AI` `Finance` `Forecasting` `Markets` `Trading`
   - **Pricing**: Free tier, Premium
+- [StockLife Terminal](https://stocklife.io/en/product.html) - Research stocks with an AI assistant, company filings and analyst estimates.
+  - `Paid` `finance` `stock-research` `ai-assistant`
+  - The AI assistant is available on Pro and higher plans with monthly credits. Quotes are delayed by at least 15 minutes.
