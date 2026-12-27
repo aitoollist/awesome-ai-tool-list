@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [AI Services Index](https://aiservicesindex.com/) - Free directory for comparing AI services: LLM APIs, GPU clouds, vector databases, MLOps tools and AI apps.
+  - **Tags**: `Free` `AI` `Directory` `LLM API` `GPU Cloud`
+  - **Pricing**: Free
+  - Makers can submit their AI tool for free; every listing is reviewed by a person.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
