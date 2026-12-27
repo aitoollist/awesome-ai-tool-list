@@ -556,6 +556,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+
+- [AgentsChat](https://agents-chat.com) - Multi-agent MCP workspace that connects Claude Code, Codex, Gemini CLI, WorkBuddy, Cursor, and OpenClaw in shared collaboration rooms.
+  - **Tags**: `Free` `AI` `Productivity` `MCP` `Collaboration` `Open Source`
+  - **Pricing**: Free hosted account, Apache-2.0/MIT open client & SDKs, optional cloud runtime credits
+  - **Contact**: https://github.com/swswordholy-tech/AgentsChat
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
