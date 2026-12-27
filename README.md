@@ -357,6 +357,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [Donezo Inbox](https://donezoinbox.com/) - Email client and hosted MCP server for Gmail and Microsoft inboxes.
+  - `Freemium` `Email` `Productivity` `MCP`
+  - AI assistants can search mail and draft replies. Sending requires approval by default, and one connected inbox is free.
+
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
