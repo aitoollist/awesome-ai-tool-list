@@ -73,6 +73,13 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free, Freemium
   - **Contact**: https://github.com/mymark21/translator-max
 
+- [Outrun](https://outrun.to) - Prepaid OpenAI-compatible AI API reaching 100+ text, image, video and speech models with one key.
+  - `Paid` `API` `Developer Tools` `Multimodal`
+  - Prepaid balance, published per-model prices, no subscription.
+
+
+
+
 ## Image & Art
 
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
