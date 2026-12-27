@@ -357,6 +357,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+
+
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
@@ -382,6 +384,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Free` `Subscription` `AI` `Transcription` `Meetings`
   - **Pricing**: Free tier, Pro
   - **Contact**: https://x.com/otter_ai
+- [58q8 AI Directory](https://58q8.com/scenes?utm_source=aitoollist&utm_medium=directory) - A curated directory of 1,294 AI sites, with 24 scene packs that group tools by workflow so you can pick tools for a task.
+  - **Tags**: `AI` `Directory` `Productivity` `Workflow`
+  - **Contact**: xujinlong76@gmail.com
 
 - [SocialPilot AI Schedule](https://chatgpt.com/g/g-67b5982938d881918a04bc76979557fc-socialpilot-ai-scheduler) - The tool helps schedule, publish, and manage posts across multiple social platforms.
   - **Tags**: `Social Media AI Scheduler` `Social Media Management` `Social Media Marketing`
