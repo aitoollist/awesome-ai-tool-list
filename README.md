@@ -75,6 +75,9 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [PutMeInPhoto](https://putmeinphoto.com/) - Add a person to a group photo using AI.
+  - `Free preview` `image editing` `portraits` `group photos`
+  - Preview the edit from a group photo and one portrait without signing up.
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
   - **Tags**: `Freemium` `AI` `Portraits` `Image Generation` `Character Training`
   - **Pricing**: Free tier, Credits system
