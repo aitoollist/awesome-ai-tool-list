@@ -558,6 +558,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Writing
 
+- [Sofia](https://www.sofia-post.com/en) - Writes social media captions from a business’s own photos.
+  - `Free/Premium` `writing` `social-media` `scheduling`
+  - The author can revise the caption and schedule publication in WhatsApp.
+
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
   - **Tags**: `Free` `No Login` `AI Humanizer` `ChatGPT checker` `AI Plagiarism Checker`
   - **Pricing**: Free tier, Premium
