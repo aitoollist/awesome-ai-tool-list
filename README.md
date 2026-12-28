@@ -355,6 +355,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [ReelHive](https://reelhive.app/) - AI real estate video maker that turns property listing photos into polished marketing videos.
+  - `Free trial/Paid` `real-estate` `video` `marketing`
+  - Dedicated real-estate video model selects suitable camera movement for each listing photo without prompts or editing software
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
