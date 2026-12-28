@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth read-only clinical health Remote MCP server (12 tools), 5 installable AI Agent `SKILL.md` skills, and 60 browser-private medical calculators.
+  - **Tags**: `Free` `AI` `MCP` `Skills` `Healthcare` `Open-Access`
+  - **Pricing**: Free (educational reference only)
+  - **Contact**: https://github.com/healthvietnam/healthvietnam.com
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
