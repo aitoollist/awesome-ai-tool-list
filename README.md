@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [TechWorld AI Tools](https://techworldaitools.com) - Directory of 1,924 AI tools, each labelled free, free plan or paid, with guides to free alternatives.
+  - `Free` `AI` `Directory` `AI Tools`
+  - Guides show free limits read on official pages and dated first-hand tests. No account needed.
+
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
