@@ -273,6 +273,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
   - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
 
+- [FreeUpscaler](https://freeupscaler.app) - Free AI image and video upscaler that runs in your browser.
+    - **Tags**: `Free` `AI Upscaler` `Image Upscaler` `Video Upscaler` `Photo Enhancer` `Privacy`
+      - **Pricing**: Free
+        - **Contact**: https://freeupscaler.app
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
