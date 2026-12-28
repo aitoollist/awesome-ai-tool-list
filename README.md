@@ -357,6 +357,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [Shopblips MCP](https://shopblips.com/docs/mcp/) - Read-only MCP connector for AI assistants to search newly verified Shopify storefronts by verification time.
+  - **Tags**: `Freemium` `MCP` `Shopify` `Sales Intelligence`
+  - **Pricing**: Free samples available; paid exports and subscriptions are optional.
+  - Sign in with a Shopblips account using OAuth to search the leads it can access.
+
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
