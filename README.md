@@ -75,6 +75,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [CursorMake](https://cursormake.com) - Turns one image into a complete Windows & macOS cursor theme with AI-generated cursors.
+  - `Free` `cursor-themes` `design` `image-generation`
+  - AI generates 12 cursors in one consistent art style with pixel-exact hotspots, shipped as a ZIP with a one-click installer
+
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
   - **Tags**: `Freemium` `AI` `Portraits` `Image Generation` `Character Training`
   - **Pricing**: Free tier, Credits system
