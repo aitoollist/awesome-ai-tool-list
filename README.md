@@ -273,6 +273,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
   - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
 
+- [EveryGen AI](https://everygen-ai.com) - All-in-one AI creative studio for guided multi-clip videos via [AI Video Wizard](https://everygen-ai.com/wizard), consistent stories with the [AI Kids Video Generator](https://everygen-ai.com/ai-kids-video-generator), and 300 DPI KDP PDFs from the [AI Coloring Book Generator](https://everygen-ai.com/ai-coloring-book-generator), plus 13 free browser tools and an [MCP server](https://everygen-ai.com/mcp).
+  - **Tags**: `Freemium` `AI` `Video` `Image` `Animation` `Coloring Book` `MCP`
+  - **Pricing**: Free plan (12 trial credits), Subscription, Credits system
+  - **Contact**: support@everygen-ai.com
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
