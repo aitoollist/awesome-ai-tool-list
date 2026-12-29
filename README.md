@@ -75,6 +75,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Image & Art
 
+- [Image-2](https://image-2.org) - AI image and poster generator built for posters, product packshots, thumbnails, and accurate typography.
+  - **Tags**: `Freemium` `AI` `Image Generation` `Posters` `Typography`
+  - **Pricing**: 1 free daily render (no login), paid 2K Flare HD packs
+  - **Contact**: https://image-2.org
+
 - [Remix Camera](https://remix.camera) - Create consistent AI portraits from your own reference photos across leading image models.
   - **Tags**: `Freemium` `AI` `Portraits` `Image Generation` `Character Training`
   - **Pricing**: Free tier, Credits system
