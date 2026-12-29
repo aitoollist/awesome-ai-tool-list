@@ -618,3 +618,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 - [FlexiAnalysis](https://flexianalysis.ai) - AI models publishing daily market forecasts across forex, commodities, indices, and crypto.
   - **Tags**: `Freemium` `AI` `Finance` `Forecasting` `Markets` `Trading`
   - **Pricing**: Free tier, Premium
+
+- [RDVCC](https://rdvcc.com/en/scene/ai) - Virtual Visa & Mastercard issuing for isolated AI API & SaaS billing.
+  - `Paid` `AI` `Finance` `Virtual Cards` `API Billing`
+  - Dedicated virtual cards with isolated spend controls for OpenAI, Anthropic, and cloud AI subscriptions.
