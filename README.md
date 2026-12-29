@@ -357,6 +357,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [NeuLume Proxy](https://proxy.neulume.ai/) - NeuLume Proxy offers a free online calculator for engineering and QA teams to compare residential, mobile, datacenter and IPv6 proxy setups by region, traffic and concurrency, and register pre-launch demand.
+  - **Tags**: `Free` `Developer Tools` `QA` `Web Tools` `Productivity` `Networking`
+  - **Pricing**: Pricing is available by configuration on the official website.
+  - **Feature**: Plan multi-region checks for websites you own or are authorized to test; payments and live proxy connections are not yet available.
+
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
