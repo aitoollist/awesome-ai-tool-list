@@ -17,6 +17,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Chat & Text
 
+- [AI Boyfriend Call](https://aiboyfriendcall.com) - Browser-based AI voice and HD video roleplay studio with 100 global accents and zero sign-up required.
+  - **Tags**: `Freemium` `AI` `Voice Chat` `Roleplay` `No Signup`
+  - **Pricing**: Free daily 30s live voice call & 3 texts, one-time passes from $9.90 (no subscription)
+  - **Contact**: https://aiboyfriendcall.com
+
 - [Aristotle](https://www.heyaristotle.com) - Conversational AI tutor that helps students in grades 6–12 reason through homework and test preparation across subjects.
   - **Tags**: `Free Trial` `Subscription` `AI` `Voice` `Tutoring` `Education`
   - **Pricing**: Three free introductory sessions; plans from $49/month
