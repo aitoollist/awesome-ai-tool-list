@@ -357,6 +357,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Productivity
 
+- [AllSwap MCP](https://allswap.io/docs/mcp) - Non-custodial cross-chain crypto swap & MCP developer server tooling.
+  - **Tags**: `Free` `AI` `MCP` `Crypto` `Cross-Chain` `Developer Tools`
+  - **Pricing**: Free
+
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
   - **Tags**: `Freemium` `AI` `Productivity` `Knowledge Base` `Personal Knowledge Management`
   - **Pricing**: Free tier, Premium
