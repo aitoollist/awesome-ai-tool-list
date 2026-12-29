@@ -350,6 +350,8 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Pricing**: Free tier, paid plans
   - **Feature**: Batch OCR API v1 with XLSX/JSONL export and a local stdio MCP server.
 
+- [iArt](https://www.iart.ai) - AI motion graphics agent that turns prompts into motion graphics videos, refined through conversational edits, for logo animation, kinetic typography and explainers.
+  - **Tags**: `Freemium` `AI` `Video` `Motion Graphics` `Animation` `Explainer Video`
 
 - [AICar Video](https://aicarvideo.com) - Turns a car dealer's listing photos into a roughly 20-second vertical video for the listing and social posts.
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
