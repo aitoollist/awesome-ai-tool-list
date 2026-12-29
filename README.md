@@ -351,6 +351,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Feature**: Batch OCR API v1 with XLSX/JSONL export and a local stdio MCP server.
 
 
+- [ImgAI](https://imgai.ai/) - Turns a still image and a motion prompt into a short video.
+  - `Free/Premium` `video` `image-to-video` `product photography`
+  - Use a product photo as the first frame and describe the camera movement.
+
 - [AICar Video](https://aicarvideo.com) - Turns a car dealer's listing photos into a roughly 20-second vertical video for the listing and social posts.
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
