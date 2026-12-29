@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+
+- [ReUI](https://reui.io/docs/mcp?utm_source=aitoollist&utm_medium=directory&utm_campaign=reui-dec26) - The ReUI MCP server connects your coding agent to the live ReUI registry.
+  - `Free/Premium` `MCP` `AI agents` `developer tools` `UI design`
+  - The server runs over Streamable HTTP and works with any MCP-capable agent.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
