@@ -355,6 +355,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [Put Me In](https://putmein.app) - Turn 1–3 photos of people or pets into music-synced viral TikTok dance and meme videos using ready-made templates and a free read-only MCP server (`https://putmein.app/mcp`).
+  - **Tags**: `Paid` `AI` `Video` `Image-to-Video` `Memes` `Social Media` `MCP`
+  - **Pricing**: Pay per video or credit plans
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
