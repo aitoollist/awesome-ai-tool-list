@@ -556,6 +556,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+
+- [Lodge](https://github.com/lodge-data/lodge) - Open-source platform that models a company's data as business objects so people and AI agents can build apps and automations on it.
+  - `Free/Premium` `open source` `AI agents` `MCP` `data platform`
+  - The Apache-2.0 core self-hosts with Docker Compose and includes an MCP server for Claude Code, Codex and Cursor.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
