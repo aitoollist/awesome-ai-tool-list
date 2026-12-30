@@ -341,6 +341,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Video
 
+- [Bazarr+](https://lavx.github.io/bazarr/) - Self-hosted subtitle platform with local Whisper transcription, OCR, LLM translation and context-aware subtitle repair.
+  - `Free/Open Source` `AI` `Video` `Subtitles` `Transcription` `Translation`
+  - Visual workflows automate search, synchronization, repair and translation; external AI API fees may apply.
+
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
   - **Tags**: `Freemium` `AI` `Video` `Avatar Video` `Social Media`
   - **Pricing**: Free signup credits, paid plans
