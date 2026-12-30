@@ -17,6 +17,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Chat & Text
 
+- [Alook](https://alook.ai/ai-team-chat) - Open-source multiplayer AI team chat for teams, clients & local agents with $0 per-seat pricing and local CLI agent bridging.
+  - **Tags**: `Free` `Open Source` `AI` `Team Chat` `Coding Agents` `Collaboration`
+  - **Pricing**: Free ($0 per human seat, 3 bots / 1 machine); Studio $20/month; House $40/month
+  - **Contact**: https://github.com/alookai/alook
+
 - [Aristotle](https://www.heyaristotle.com) - Conversational AI tutor that helps students in grades 6–12 reason through homework and test preparation across subjects.
   - **Tags**: `Free Trial` `Subscription` `AI` `Voice` `Tutoring` `Education`
   - **Pricing**: Three free introductory sessions; plans from $49/month
