@@ -557,12 +557,13 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
 ## Writing
-
+- [AwkwardReply AI](https://awkwardreply.io) - Free, no-signup AI text reply generator for awkward workplace, client, and personal messages, with 5 tones, screenshot reading, and 41 scenario guides.
+  - **Tags**: `Free` `No Login` `AI` `Writing` `Communication` `Productivity`
+  - **Pricing**: Free
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
   - **Tags**: `Free` `No Login` `AI Humanizer` `ChatGPT checker` `AI Plagiarism Checker`
   - **Pricing**: Free tier, Premium
-  - **Contact**:  https://x.com/zerogpt01
-    
+  - **Contact**:  https://x.com/zerog
 - [AI Joke Generator](https://www.aijokegenerator.org) - An AI-powered joke generator.
   - **Tags**: `Free` `AI` `Joke` `Humor` `Writing`
   - **Pricing**: Free
