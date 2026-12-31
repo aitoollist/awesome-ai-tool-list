@@ -355,6 +355,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [FPSSynthNet](https://yandleyick.com/FPSSynthNetv5) - Restores compressed first-person shooter gameplay for montage editors using five consecutive video frames.
+  - `Free` `Open Source` `Video Restoration` `Gaming`
+  - V5 turns 1080p60 footage into 4K60 while preserving the timing of every frame and cut.
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
