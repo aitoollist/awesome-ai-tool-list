@@ -400,6 +400,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Free` `AI` `Productivity` `Prompts` `Chinese`
   - Includes templates for writing workflows, PPT outlines, meeting notes, and content operations.
 
+- [DSH Explore](https://dshapp.ai/templates) - Adapt AI coding prompts for interactive web projects and check the results with a short test for each prompt.
+  - `Free` `AI` `Productivity` `Prompts`
+  - The gear exercise lets you check both the direction and the amount of rotation.
+
 - [Pie Chart Maker](https://piechartmaker.site) - Create Free Pie Charts Instantly
   - **Tags**: `Free` `pie chart` `Productivity` `Business`
   - **Pricing**: Free
