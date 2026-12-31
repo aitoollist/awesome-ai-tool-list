@@ -556,6 +556,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+
+- [Libo MCP](https://libokang.com/mcp/) - Remote MCP server that casts BaZi (Four Pillars), Zi Wei Dou Shu, Qi Men Dun Jia, and Liu Yao charts in AI clients with true solar time and OAuth 2.1.
+  - **Tags**:     
+  - **Pricing**: Chart calculations are free after sign-in (rate-limited); readings use Libo quota.
+  - **Contact**: hello@libokang.com
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
