@@ -355,6 +355,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [AlphaDrama](https://www.getalphadrama.com/ai-drama-generator) - Browser AI studio for vertical 9:16 short dramas with 3-view casting sheets and product photo-to-video commerce ads (80+ formats with packaging-text verification).
+  - **Tags**: `Freemium` `AI` `Video` `Short Drama` `Ecommerce Ads` `MCP`
+  - **Pricing**: Free $0 (watermarked), plans from $19/mo, or non-expiring credit packs from $9.90 / 3,600 credits
+  - **Feature**: Max 2K output, exact credit quote before every render, 100% auto-refund on technical failures, remote MCP server & Open API.
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
