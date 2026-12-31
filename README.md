@@ -355,6 +355,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Video` `Automotive` `Car Dealers`
   - **Pricing**: First sample free with watermark, clean file from $59
 
+- [FastFaceSwap](https://fastfaceswap.live) - Real-time face swap and camera restyle (anime, 3D) for video calls and streams, rendered on cloud GPUs, with a virtual camera in the Chrome extension and the Windows and macOS apps.
+  - **Tags**: `Free Trial` `AI` `Video` `Face Swap` `Virtual Camera` `Live Streaming`
+  - **Pricing**: 18 free signup credits (no card), credit packs from $9.90
+
 ## Productivity
 
 - [Remio](https://remio.ai/) - Local-first AI memory and knowledge base for retrieving personal context from files, webpages, recordings, emails, and notes.
