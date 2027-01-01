@@ -556,6 +556,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.
+  - `Paid` `AI` `Productivity` `MCP` `Event Management`
+  - Official hosted server with 51 tools; included in every Eventtia plan at no extra cost.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
