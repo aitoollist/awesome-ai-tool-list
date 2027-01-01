@@ -556,6 +556,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [DinGo for Codex](https://cedar15243.github.io/dingo-for-codex/en/) - Draft, edit and undo follow-up prompts in the Codex composer on Windows.
+  - `Free` `Developer Tools` `Codex` `Prompt Editing`
+  - Try three browser examples without an API key. The desktop UI is in Chinese; model usage may cost extra.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
