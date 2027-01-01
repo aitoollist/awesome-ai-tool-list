@@ -556,6 +556,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+- [Jobs API](https://thejobsapi.com/docs/mcp) - Search job postings by title, city or remote status from an AI assistant that supports MCP.
+  - `Free/Premium` `MCP` `Job Search` `Productivity`
+  - Try the daily US sample without a key or connect an account for full searches and posting details.
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
