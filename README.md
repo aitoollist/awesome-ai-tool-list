@@ -273,6 +273,11 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Tags**: `Freemium` `AI` `Headshots` `Profile Photos` `Job Applications`
   - **Pricing**: First photo free, one-time unlock from 4.99 EUR, no subscription
 
+- [API Stable](https://apistable.ai/) - Hosted API for image and video generation with one API key, plus a model catalog to compare inputs, playgrounds and pricing before writing code.
+  - **Tags**: `Paid` `API` `Image Generation` `Video Generation` `MCP` `Developer Tools`
+  - **Pricing**: Usage-based shared credits; pay per image, per second of video, or per request
+  - **Feature**: Async task API with an MCP endpoint (list_apis, get_api, call_api) at https://apistable.ai/mcp
+
 ## Audio & Speech
 
 - [StorySing](https://storysing.me/) - Turns one real memory and a short speaking-voice sample into an original personalized song; no singing required.
