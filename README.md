@@ -447,6 +447,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Feature**: Runs as a dependency-free Bash wrapper with separate local state for each profile
 
 
+- [NotchNook Pro](https://notchnook.pro/) - Shows Claude Code and Codex session activity in the macOS notch.
+  - `Paid` `Productivity` `Developer Tools` `Claude Code` `Codex`
+  - Respond to agent approval requests from the notch.
+
 - [Cactal](https://cactal.ai) - The website platform for AI agents.
   - `Freemium` `AI agents` `MCP` `website builder` `developer tools`
   - Versioned publishing with preview and rollback
