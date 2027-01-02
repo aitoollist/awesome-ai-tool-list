@@ -341,6 +341,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
 
 ## Video
 
+- [GenPlenty](https://genplenty.com/) - Animate a still image by describing subject movement and camera direction.
+  - `Paid` `video` `image-to-video` `animation`
+  - Compare credit estimates for different models and resolutions before rendering.
+
 - [ImagineClip](https://imagineclip.com) - AI video generator for social clips, avatar videos, and stylized visual effects.
   - **Tags**: `Freemium` `AI` `Video` `Avatar Video` `Social Media`
   - **Pricing**: Free signup credits, paid plans
