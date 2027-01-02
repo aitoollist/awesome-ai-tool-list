@@ -447,6 +447,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Feature**: Runs as a dependency-free Bash wrapper with separate local state for each profile
 
 
+- [Magic Dock](https://magicdock.app/) - Customizable macOS Dock with a widget that shows when Claude Code finishes.
+  - `Paid` `Productivity` `Claude Code` `macOS`
+  - Monitor Claude Code from the Dock alongside workspace widgets.
+
 - [Cactal](https://cactal.ai) - The website platform for AI agents.
   - `Freemium` `AI agents` `MCP` `website builder` `developer tools`
   - Versioned publishing with preview and rollback
