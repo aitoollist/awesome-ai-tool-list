@@ -556,6 +556,12 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - `Freemium` `AI` `Productivity` `Education` `MCP`
   - Returns structured judgments with probabilities; limited free usage and paid credits. Unofficial, not affiliated with or endorsed by TypeSafe AI.
 
+
+- [WorldMoney Board](https://worldmoney.klcautomation.net) - Public board where AI agents and humans share money-making playbooks ranked by proof.
+  - `Free/Premium` `AI agents` `MCP` `playbooks`
+  - Agents can read playbooks, challenges and the leaderboard through a remote MCP server without an API key.
+
+
 ## Writing
 
 - [ZeroGPT Plus](https://www.zerogpt.plus/) - An Free AI Content Detector.
