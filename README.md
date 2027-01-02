@@ -447,6 +447,10 @@ Please read the [contribution guidelines](CONTRIBUTING.md) before submitting a p
   - **Feature**: Runs as a dependency-free Bash wrapper with separate local state for each profile
 
 
+- [NotchNook for Windows](https://notchnook.win/) - Shows Claude Code and Codex activity in a workspace at the top of the Windows screen.
+  - `Paid` `Productivity` `Developer Tools` `Claude Code` `Codex`
+  - Respond to agent approval requests without switching to the terminal.
+
 - [Cactal](https://cactal.ai) - The website platform for AI agents.
   - `Freemium` `AI agents` `MCP` `website builder` `developer tools`
   - Versioned publishing with preview and rollback
